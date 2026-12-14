@@ -1,0 +1,159 @@
+# =========================================================
+# onUs — root repo (docs · design only)
+# Code lives in separate repos:
+#   onUs-api/
+#   onUs-mobile-app/
+# =========================================================
+
+# ---------- Separate repos (cloned locally, not tracked here) ----------
+/onUs-api/
+/onUs-web-app/
+
+# ---------- OS ----------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ---------- Editors / IDEs ----------
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+*.swp
+*.swo
+*~
+.history/
+
+# ---------- Environment & secrets ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.p12
+*.key
+secrets/
+**/secrets/
+
+# ---------- Logs ----------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================================================
+# Flutter / Dart (apps/mobile)
+# =========================================================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+*.iml
+
+# Flutter generated
+**/generated_plugin_registrant.*
+**/ephemeral/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+
+# Firebase config (kept local, one per environment)
+**/android/app/google-services.json
+**/android/app/src/*/google-services.json
+**/ios/Runner/GoogleService-Info.plist
+**/ios/config/*/GoogleService-Info.plist
+**/lib/firebase_options*.dart
+
+# ---------- Android ----------
+**/android/.gradle/
+**/android/captures/
+**/android/local.properties
+**/android/key.properties
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/gradle/wrapper/gradle-wrapper.jar
+*.jks
+*.keystore
+.cxx/
+.externalNativeBuild/
+
+# ---------- iOS / Xcode ----------
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/**/xcuserdata/
+**/ios/**/*.xcworkspace/xcuserdata/
+**/ios/**/DerivedData/
+**/ios/**/*.moved-aside
+**/ios/**/*.mode1v3
+**/ios/**/*.mode2v3
+**/ios/**/*.pbxuser
+**/ios/**/*.perspectivev3
+*.mobileprovision
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# =========================================================
+# Node.js / TypeScript (services/api)
+# =========================================================
+node_modules/
+dist/
+.build/
+out/
+*.tsbuildinfo
+.eslintcache
+.npm/
+.yarn/*
+!.yarn/releases
+.pnp.*
+coverage/
+.nyc_output/
+
+# =========================================================
+# AWS infrastructure (infra)
+# =========================================================
+# SAM
+.aws-sam/
+samconfig.local.toml
+packaged.yaml
+
+# CDK
+cdk.out/
+cdk.context.local.json
+
+# Local credentials / event payloads with real data
+.aws/
+events/*.local.json
+
+# =========================================================
+# Misc
+# =========================================================
+tmp/
+temp/
+*.bak
+*.orig
+
+# Claude AI
+.claude/    
+Claude.*
