@@ -1,0 +1,30 @@
+﻿ID,Status,Decision or proposal,Impact or review point,Source page,Reviewer,Date resolved,Change rationale
+D01,Confirmed,"Company in Italy, European market",Support Italian business details and a country-aware billing flow. Review each selling market before activation.,2,,,
+D02,Confirmed,Five languages,"Launch in Italian, English, French, German and Spanish. The business and the cardholder may use different languages.",2,,,
+D03,Confirmed,Multiple business types,"Use a configurable stamp count, qualifying purchase and reward. Keep industry terms in templates.",2,,,
+D04,Confirmed,QR enrollment and digital loyalty,Customers join from a QR code. Staff confirm qualifying visits. Support a free sixth service after five paid visits.,2,,,
+D05,Confirmed,Business subscriptions,"Businesses pay through Stripe. Customers do not pay NextOnUs to join, view a card or claim rewards.",2,,,
+D06,Confirmed,Two free months,Give each eligible business a full two-month trial. This replaces the earlier 14-day proposal.,2,,,
+D07,Confirmed,Next.js and TypeScript,Build the web experience in Next.js with TypeScript. It must work at a counter on a phone.,2,,,
+D08,Confirmed,Serverless AWS and DynamoDB,Use managed AWS services for the backend. Store loyalty and business records in DynamoDB.,2,,,
+D09,Confirmed,Custom owner messages,Owners can write to eligible customers of their business. The delivery channel still needs approval.,2,,,
+D10,Confirmed,Apple and Google only,"Use Apple or Google for sign-up and sign-in. NextOnUs never asks users to create, enter or reset a password.",2,,,
+D11,Confirmed,NextOnUs,Use NextOnUs in product copy. The preferred domain is next-on-us.com. See page 34.,2,Founder,2026-12-16,Founder chose next-on-us.com. NextOnUs replaces onUs in the specification. See P01 and page 34 before public use.
+D12,Confirmed,Interface colors,Use the [Minimals](https://minimals.cc/) orange preset. Pair amber #FDA92D with slate #1C252E and charcoal #141A21 in the dashboard and wallet.,2,Founder,2026-12-13,Founder selected the Minimals orange preset.
+D13,Confirmed,Nearby Reminders,Include optional reminders for saved wallet cards near a business location. See pages 25–27.,2,,2026-12-14,MVP includes wallet proximity reminders. See P09 for plan availability.
+D14,Confirmed,Personal cards and secure redemption,Restrict Wallet sharing. Only the signed-in cardholder can request a single-use reward code. See pages 30–31.,2,Founder,2026-12-14,Restrict pass sharing and require a single-use web code to spend a reward. See pages 30–31.
+D15,Confirmed,Birthday rewards,Let owners offer an optional birthday gift that preserves stamp progress. See pages 32–33.,2,Founder,2026-12-14,Include optional birthday gifts. D14 covers redemption. Pilot defaults remain proposed in P10.
+D16,Confirmed,One guest page for QR and NFC,"Owners choose whether to show a menu, guest Wi-Fi and Google reviews alongside the loyalty card. All three are optional.",Guest page addendum,,,Customers can open the same page by scanning a code or tapping a tag.
+P01,Proposed,"Check potential confusion with [Next On Us](https://nextonus.app/), another digital loyalty service.",Founder before launch. Review EU and Italian marks and confirm control of next-on-us.com.,3,,,
+P02,Proposed,"Use EUR, three plans and the limits on page 11.",Founder before publishing prices or creating live Stripe prices.,3,,,
+P03,Proposed,"Offer two calendar months of Pro from first publication, with no payment card required.",Founder before onboarding design. Confirm pause and redemption policy.,3,,,
+P04,Proposed,Show the offer before sign-in. D14 requires an account to own a card. Keep marketing optional.,Product and privacy lead before pilot. Review the public preview and signup flow.,3,,,
+P05,Proposed,Use direct Apple and Google integrations with a browser fallback.,Engineering before promising branded passes. Verify issuance rights and test devices.,3,,,
+P06,Proposed,Send custom email and one optional inactivity reminder.,Product before enabling campaigns. Approve quotas and country rules.,3,,,
+P07,Proposed,"Use Frankfurt, DynamoDB On-Demand and AWS CDK.","Engineering before provisioning. Verify regional support, cost and transfer routes.",3,,,
+P08,Proposed,"Approve the Italian invoicing process, reward templates and retention periods.",Finance and privacy leads before live sales or merchant enrollment.,3,,,
+P09,Proposed,"Offer Nearby Reminders on Pro and Business, including the Pro trial.",Founder before launch. Plan eligibility is still open. Keep billing code deferred.,3,,,
+P10,Proposed,One birthday gift per business and member each year. Require a prior paid visit. Allow seven days to redeem.,"Product and privacy leads before pilot. Review eligibility, duration, plan access and notices.",3,,,
+R01,Next release,NextOnUs for Two,Keep a reward or split it with a friend visiting the business for the first time.,29,Founder,2026-12-14,Selected for the release after the MVP. Pilot rules remain proposed.
+R02,Next release,Quiet Hours,Earn a bonus stamp for a qualifying paid visit during a slower period chosen by the owner.,29,Founder,2026-12-14,Selected for the release after the MVP. Pilot rules remain proposed.
+R03,Next release,Smart Win-Back,Get one optional reminder when a visit is overdue based on personal visit history at this business.,29,Founder,2026-12-14,Selected for the release after the MVP. Pilot rules remain proposed.

@@ -154,6 +154,7 @@ temp/
 *.bak
 *.orig
 
-# Claude AI
+# AI files
 .claude/    
 Claude.*
+AGENTS.md
