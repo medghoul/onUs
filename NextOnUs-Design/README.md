@@ -1,0 +1,13 @@
+# NextOnUs design preview
+
+Open **preview.html** locally in a modern browser. Choose Desktop or Mobile to change the layout while staying on the same screen. The monitor or phone icon switches layouts on a narrow device. Choose S04 to start at the dashboard. Open S05 to pick a preset, choose a custom color or enter a six-digit hex code. The preview keeps the chosen color across screens until the page reloads. The Next.js app saves the color to the loyalty program. Choose S02 to see owner sign-in, S10 to see customer enrollment, and S12 for saving the card. The sun and moon button changes the theme. Show links highlights interactive controls. The app and prototype use sample data. The prototype simulates account access and wallet buttons. The countdown is illustrative.
+
+The original 20 MVP screens are joined by four guest flows. Choose S21 for owner settings and S22 for the guest page, then open the sample menu or Wi-Fi. The interactive web app supports real configuration. The design walkthrough uses example values. Small viewports use the mobile layouts, including the menu, dashboard and counter. The screen list includes three recovery cases for camera access, member lookup and expired claim codes. The design walkthrough is in English. The Next.js sign-in UI supports English, French, German, Italian and Spanish.
+
+## Figma handoff
+
+The [original Figma file](https://www.figma.com/design/UZzmTHaFAu1X1Hv6VEqfrp/NextOnUs?node-id=9-718) remains at the first design pass. The Figma Starter call limit prevented syncing this update. The desktop/screens folder contains 46 desktop layouts at 1280 × 852. The mobile/screens folder contains 47 mobile layouts at 390 × 844 including the workspace menu. The screen numbers match across devices. Each device folder also has dark mode SVGs under dark and sample PNGs under previews. Use interactions.json for the button targets and destinations. The assets folder includes separate provider marks and both sign-in buttons. The source vectors and PNG files can be placed in Figma. The amber palette, Public Sans typography and layout take inspiration from the Minimals dashboard. All screens use original NextOnUs layouts and sample content.
+
+## Provider artwork
+
+Apple mark from [Sign in with Apple JS](https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js). Google mark from [Google Identity](https://developers.google.com/identity/branding-guidelines). These belong to their respective owners. Wallet buttons are conceptual. Use the approved wallet badges for native pass issuance. The QR codes are for demonstration only. Public Sans and Lucide licenses are in assets.

@@ -1,0 +1,4876 @@
+{
+  "desktop": {
+    "S01": {
+      "name": "Public site",
+      "role": "Visitor",
+      "links": [
+        {
+          "x": 461,
+          "y": 32,
+          "w": 124,
+          "h": 44,
+          "to": "S10",
+          "label": "How it works"
+        },
+        {
+          "x": 618,
+          "y": 32,
+          "w": 124,
+          "h": 44,
+          "to": "S15",
+          "label": "Pricing"
+        },
+        {
+          "x": 923,
+          "y": 30,
+          "w": 110,
+          "h": 48,
+          "to": "S02",
+          "label": "Sign in"
+        },
+        {
+          "x": 1047,
+          "y": 30,
+          "w": 164,
+          "h": 48,
+          "to": "S02",
+          "label": "Start free trial"
+        },
+        {
+          "x": 110,
+          "y": 525,
+          "w": 230,
+          "h": 54,
+          "to": "S02",
+          "label": "Try two months free"
+        },
+        {
+          "x": 358,
+          "y": 525,
+          "w": 169,
+          "h": 54,
+          "to": "S10",
+          "label": "See a sample card"
+        }
+      ]
+    },
+    "S04": {
+      "name": "Overview",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 14,
+          "y": 184,
+          "w": 206,
+          "h": 42,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 14,
+          "y": 231,
+          "w": 206,
+          "h": 42,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 14,
+          "y": 278,
+          "w": 206,
+          "h": 42,
+          "to": "S05",
+          "label": "Card editor"
+        },
+        {
+          "x": 14,
+          "y": 325,
+          "w": 206,
+          "h": 42,
+          "to": "S06",
+          "label": "QR code & NFC"
+        },
+        {
+          "x": 14,
+          "y": 372,
+          "w": 206,
+          "h": 42,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 14,
+          "y": 419,
+          "w": 206,
+          "h": 42,
+          "to": "S14",
+          "label": "Campaigns"
+        },
+        {
+          "x": 14,
+          "y": 512,
+          "w": 206,
+          "h": 42,
+          "to": "S09",
+          "label": "Team and sites"
+        },
+        {
+          "x": 14,
+          "y": 559,
+          "w": 206,
+          "h": 42,
+          "to": "S15",
+          "label": "Billing"
+        },
+        {
+          "x": 14,
+          "y": 606,
+          "w": 206,
+          "h": 42,
+          "to": "S16",
+          "label": "Settings"
+        },
+        {
+          "x": 27,
+          "y": 777,
+          "w": 172,
+          "h": 40,
+          "to": "S15",
+          "label": "View plans"
+        },
+        {
+          "x": 302,
+          "y": 246,
+          "w": 173,
+          "h": 48,
+          "to": "S07",
+          "label": "Open counter"
+        },
+        {
+          "x": 914,
+          "y": 112,
+          "w": 326,
+          "h": 208,
+          "to": "S06",
+          "label": "Display QR code"
+        },
+        {
+          "x": 272,
+          "y": 341,
+          "w": 310,
+          "h": 134,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 601,
+          "y": 341,
+          "w": 310,
+          "h": 134,
+          "to": "S08",
+          "label": "Paid visits"
+        },
+        {
+          "x": 930,
+          "y": 341,
+          "w": 310,
+          "h": 134,
+          "to": "S08",
+          "label": "Rewards used"
+        },
+        {
+          "x": 1138,
+          "y": 508,
+          "w": 92,
+          "h": 44,
+          "to": "S08",
+          "label": "All members"
+        }
+      ]
+    },
+    "S05": {
+      "name": "Card editor",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 14,
+          "y": 137,
+          "w": 206,
+          "h": 42,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 14,
+          "y": 184,
+          "w": 206,
+          "h": 42,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 14,
+          "y": 231,
+          "w": 206,
+          "h": 42,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 14,
+          "y": 325,
+          "w": 206,
+          "h": 42,
+          "to": "S06",
+          "label": "QR code & NFC"
+        },
+        {
+          "x": 14,
+          "y": 372,
+          "w": 206,
+          "h": 42,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 14,
+          "y": 419,
+          "w": 206,
+          "h": 42,
+          "to": "S14",
+          "label": "Campaigns"
+        },
+        {
+          "x": 14,
+          "y": 512,
+          "w": 206,
+          "h": 42,
+          "to": "S09",
+          "label": "Team and sites"
+        },
+        {
+          "x": 14,
+          "y": 559,
+          "w": 206,
+          "h": 42,
+          "to": "S15",
+          "label": "Billing"
+        },
+        {
+          "x": 14,
+          "y": 606,
+          "w": 206,
+          "h": 42,
+          "to": "S16",
+          "label": "Settings"
+        },
+        {
+          "x": 27,
+          "y": 777,
+          "w": 172,
+          "h": 40,
+          "to": "S15",
+          "label": "View plans"
+        },
+        {
+          "x": 1035,
+          "y": 125,
+          "w": 205,
+          "h": 48,
+          "to": "S21",
+          "label": "Publish card"
+        },
+        {
+          "x": 816,
+          "y": 742,
+          "w": 394,
+          "h": 48,
+          "to": "S11",
+          "label": "Preview customer card"
+        }
+      ]
+    },
+    "S06": {
+      "name": "QR code & NFC",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 14,
+          "y": 137,
+          "w": 206,
+          "h": 42,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 14,
+          "y": 184,
+          "w": 206,
+          "h": 42,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 14,
+          "y": 231,
+          "w": 206,
+          "h": 42,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 14,
+          "y": 278,
+          "w": 206,
+          "h": 42,
+          "to": "S05",
+          "label": "Card editor"
+        },
+        {
+          "x": 14,
+          "y": 372,
+          "w": 206,
+          "h": 42,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 14,
+          "y": 419,
+          "w": 206,
+          "h": 42,
+          "to": "S14",
+          "label": "Campaigns"
+        },
+        {
+          "x": 14,
+          "y": 512,
+          "w": 206,
+          "h": 42,
+          "to": "S09",
+          "label": "Team and sites"
+        },
+        {
+          "x": 14,
+          "y": 559,
+          "w": 206,
+          "h": 42,
+          "to": "S15",
+          "label": "Billing"
+        },
+        {
+          "x": 14,
+          "y": 606,
+          "w": 206,
+          "h": 42,
+          "to": "S16",
+          "label": "Settings"
+        },
+        {
+          "x": 27,
+          "y": 777,
+          "w": 172,
+          "h": 40,
+          "to": "S15",
+          "label": "View plans"
+        },
+        {
+          "x": 1035,
+          "y": 125,
+          "w": 205,
+          "h": 48,
+          "to": "S22",
+          "label": "Preview guest page"
+        },
+        {
+          "x": 297,
+          "y": 578,
+          "w": 390,
+          "h": 48,
+          "to": "S21",
+          "label": "Edit guest page"
+        }
+      ]
+    },
+    "S08": {
+      "name": "Members",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 14,
+          "y": 137,
+          "w": 206,
+          "h": 42,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 14,
+          "y": 184,
+          "w": 206,
+          "h": 42,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 14,
+          "y": 278,
+          "w": 206,
+          "h": 42,
+          "to": "S05",
+          "label": "Card editor"
+        },
+        {
+          "x": 14,
+          "y": 325,
+          "w": 206,
+          "h": 42,
+          "to": "S06",
+          "label": "QR code & NFC"
+        },
+        {
+          "x": 14,
+          "y": 372,
+          "w": 206,
+          "h": 42,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 14,
+          "y": 419,
+          "w": 206,
+          "h": 42,
+          "to": "S14",
+          "label": "Campaigns"
+        },
+        {
+          "x": 14,
+          "y": 512,
+          "w": 206,
+          "h": 42,
+          "to": "S09",
+          "label": "Team and sites"
+        },
+        {
+          "x": 14,
+          "y": 559,
+          "w": 206,
+          "h": 42,
+          "to": "S15",
+          "label": "Billing"
+        },
+        {
+          "x": 14,
+          "y": 606,
+          "w": 206,
+          "h": 42,
+          "to": "S16",
+          "label": "Settings"
+        },
+        {
+          "x": 27,
+          "y": 777,
+          "w": 172,
+          "h": 40,
+          "to": "S15",
+          "label": "View plans"
+        },
+        {
+          "x": 1035,
+          "y": 125,
+          "w": 205,
+          "h": 48,
+          "to": "S07",
+          "label": "Open counter"
+        }
+      ]
+    },
+    "S09": {
+      "name": "Team and sites",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 14,
+          "y": 137,
+          "w": 206,
+          "h": 42,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 14,
+          "y": 184,
+          "w": 206,
+          "h": 42,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 14,
+          "y": 231,
+          "w": 206,
+          "h": 42,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 14,
+          "y": 278,
+          "w": 206,
+          "h": 42,
+          "to": "S05",
+          "label": "Card editor"
+        },
+        {
+          "x": 14,
+          "y": 325,
+          "w": 206,
+          "h": 42,
+          "to": "S06",
+          "label": "QR code & NFC"
+        },
+        {
+          "x": 14,
+          "y": 372,
+          "w": 206,
+          "h": 42,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 14,
+          "y": 419,
+          "w": 206,
+          "h": 42,
+          "to": "S14",
+          "label": "Campaigns"
+        },
+        {
+          "x": 14,
+          "y": 559,
+          "w": 206,
+          "h": 42,
+          "to": "S15",
+          "label": "Billing"
+        },
+        {
+          "x": 14,
+          "y": 606,
+          "w": 206,
+          "h": 42,
+          "to": "S16",
+          "label": "Settings"
+        },
+        {
+          "x": 27,
+          "y": 777,
+          "w": 172,
+          "h": 40,
+          "to": "S15",
+          "label": "View plans"
+        },
+        {
+          "x": 1006,
+          "y": 715,
+          "w": 210,
+          "h": 48,
+          "to": "S19",
+          "label": "Nearby reminders"
+        }
+      ]
+    },
+    "S19": {
+      "name": "Nearby reminders",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 14,
+          "y": 137,
+          "w": 206,
+          "h": 42,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 14,
+          "y": 184,
+          "w": 206,
+          "h": 42,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 14,
+          "y": 231,
+          "w": 206,
+          "h": 42,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 14,
+          "y": 278,
+          "w": 206,
+          "h": 42,
+          "to": "S05",
+          "label": "Card editor"
+        },
+        {
+          "x": 14,
+          "y": 325,
+          "w": 206,
+          "h": 42,
+          "to": "S06",
+          "label": "QR code & NFC"
+        },
+        {
+          "x": 14,
+          "y": 419,
+          "w": 206,
+          "h": 42,
+          "to": "S14",
+          "label": "Campaigns"
+        },
+        {
+          "x": 14,
+          "y": 512,
+          "w": 206,
+          "h": 42,
+          "to": "S09",
+          "label": "Team and sites"
+        },
+        {
+          "x": 14,
+          "y": 559,
+          "w": 206,
+          "h": 42,
+          "to": "S15",
+          "label": "Billing"
+        },
+        {
+          "x": 14,
+          "y": 606,
+          "w": 206,
+          "h": 42,
+          "to": "S16",
+          "label": "Settings"
+        },
+        {
+          "x": 27,
+          "y": 777,
+          "w": 172,
+          "h": 40,
+          "to": "S15",
+          "label": "View plans"
+        },
+        {
+          "x": 1035,
+          "y": 125,
+          "w": 205,
+          "h": 48,
+          "to": "S04",
+          "label": "Save settings"
+        },
+        {
+          "x": 809,
+          "y": 727,
+          "w": 405,
+          "h": 48,
+          "to": "S20",
+          "label": "View customer preference"
+        }
+      ]
+    },
+    "S14": {
+      "name": "New campaign",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 14,
+          "y": 137,
+          "w": 206,
+          "h": 42,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 14,
+          "y": 184,
+          "w": 206,
+          "h": 42,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 14,
+          "y": 231,
+          "w": 206,
+          "h": 42,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 14,
+          "y": 278,
+          "w": 206,
+          "h": 42,
+          "to": "S05",
+          "label": "Card editor"
+        },
+        {
+          "x": 14,
+          "y": 325,
+          "w": 206,
+          "h": 42,
+          "to": "S06",
+          "label": "QR code & NFC"
+        },
+        {
+          "x": 14,
+          "y": 372,
+          "w": 206,
+          "h": 42,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 14,
+          "y": 512,
+          "w": 206,
+          "h": 42,
+          "to": "S09",
+          "label": "Team and sites"
+        },
+        {
+          "x": 14,
+          "y": 559,
+          "w": 206,
+          "h": 42,
+          "to": "S15",
+          "label": "Billing"
+        },
+        {
+          "x": 14,
+          "y": 606,
+          "w": 206,
+          "h": 42,
+          "to": "S16",
+          "label": "Settings"
+        },
+        {
+          "x": 27,
+          "y": 777,
+          "w": 172,
+          "h": 40,
+          "to": "S15",
+          "label": "View plans"
+        }
+      ]
+    },
+    "S15": {
+      "name": "Plans and billing",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 14,
+          "y": 137,
+          "w": 206,
+          "h": 42,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 14,
+          "y": 184,
+          "w": 206,
+          "h": 42,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 14,
+          "y": 231,
+          "w": 206,
+          "h": 42,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 14,
+          "y": 278,
+          "w": 206,
+          "h": 42,
+          "to": "S05",
+          "label": "Card editor"
+        },
+        {
+          "x": 14,
+          "y": 325,
+          "w": 206,
+          "h": 42,
+          "to": "S06",
+          "label": "QR code & NFC"
+        },
+        {
+          "x": 14,
+          "y": 372,
+          "w": 206,
+          "h": 42,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 14,
+          "y": 419,
+          "w": 206,
+          "h": 42,
+          "to": "S14",
+          "label": "Campaigns"
+        },
+        {
+          "x": 14,
+          "y": 512,
+          "w": 206,
+          "h": 42,
+          "to": "S09",
+          "label": "Team and sites"
+        },
+        {
+          "x": 14,
+          "y": 606,
+          "w": 206,
+          "h": 42,
+          "to": "S16",
+          "label": "Settings"
+        }
+      ]
+    },
+    "S16": {
+      "name": "Settings",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 14,
+          "y": 137,
+          "w": 206,
+          "h": 42,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 14,
+          "y": 184,
+          "w": 206,
+          "h": 42,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 14,
+          "y": 231,
+          "w": 206,
+          "h": 42,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 14,
+          "y": 278,
+          "w": 206,
+          "h": 42,
+          "to": "S05",
+          "label": "Card editor"
+        },
+        {
+          "x": 14,
+          "y": 325,
+          "w": 206,
+          "h": 42,
+          "to": "S06",
+          "label": "QR code & NFC"
+        },
+        {
+          "x": 14,
+          "y": 372,
+          "w": 206,
+          "h": 42,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 14,
+          "y": 419,
+          "w": 206,
+          "h": 42,
+          "to": "S14",
+          "label": "Campaigns"
+        },
+        {
+          "x": 14,
+          "y": 512,
+          "w": 206,
+          "h": 42,
+          "to": "S09",
+          "label": "Team and sites"
+        },
+        {
+          "x": 14,
+          "y": 559,
+          "w": 206,
+          "h": 42,
+          "to": "S15",
+          "label": "Billing"
+        },
+        {
+          "x": 27,
+          "y": 777,
+          "w": 172,
+          "h": 40,
+          "to": "S15",
+          "label": "View plans"
+        },
+        {
+          "x": 1035,
+          "y": 125,
+          "w": 205,
+          "h": 48,
+          "to": "S04",
+          "label": "Save changes"
+        },
+        {
+          "x": 814,
+          "y": 394,
+          "w": 390,
+          "h": 61,
+          "to": "S09",
+          "label": "Manage team access"
+        },
+        {
+          "x": 814,
+          "y": 491,
+          "w": 390,
+          "h": 61,
+          "to": "S15",
+          "label": "Subscription"
+        }
+      ]
+    },
+    "S17": {
+      "name": "Admin overview",
+      "role": "Platform admin",
+      "links": [
+        {
+          "x": 14,
+          "y": 184,
+          "w": 206,
+          "h": 42,
+          "to": "S18",
+          "label": "Business support"
+        },
+        {
+          "x": 1035,
+          "y": 125,
+          "w": 205,
+          "h": 48,
+          "to": "S18",
+          "label": "Business support"
+        }
+      ]
+    },
+    "S18": {
+      "name": "Business support",
+      "role": "Platform admin",
+      "links": [
+        {
+          "x": 14,
+          "y": 137,
+          "w": 206,
+          "h": 42,
+          "to": "S17",
+          "label": "Admin overview"
+        }
+      ]
+    },
+    "Start": {
+      "name": "Explore NextOnUs",
+      "role": "Overview",
+      "links": [
+        {
+          "x": 54,
+          "y": 538,
+          "w": 378,
+          "h": 98,
+          "to": "S04",
+          "label": "Business dashboard"
+        },
+        {
+          "x": 450,
+          "y": 538,
+          "w": 378,
+          "h": 98,
+          "to": "S10",
+          "label": "Join at the café"
+        },
+        {
+          "x": 846,
+          "y": 538,
+          "w": 378,
+          "h": 98,
+          "to": "S07",
+          "label": "Staff counter"
+        },
+        {
+          "x": 54,
+          "y": 651,
+          "w": 378,
+          "h": 98,
+          "to": "S11-ready",
+          "label": "Reward ready"
+        },
+        {
+          "x": 450,
+          "y": 651,
+          "w": 378,
+          "h": 98,
+          "to": "S11-birthday",
+          "label": "Birthday gift"
+        },
+        {
+          "x": 846,
+          "y": 651,
+          "w": 378,
+          "h": 98,
+          "to": "S13",
+          "label": "Card preferences"
+        },
+        {
+          "x": 177,
+          "y": 785,
+          "w": 164,
+          "h": 45,
+          "to": "S01",
+          "label": "Owner signup"
+        },
+        {
+          "x": 343,
+          "y": 785,
+          "w": 164,
+          "h": 45,
+          "to": "S07-gift",
+          "label": "Birthday at the till"
+        },
+        {
+          "x": 534,
+          "y": 785,
+          "w": 164,
+          "h": 45,
+          "to": "S17",
+          "label": "Admin support"
+        },
+        {
+          "x": 712,
+          "y": 785,
+          "w": 164,
+          "h": 45,
+          "to": "S11",
+          "label": "Member card"
+        }
+      ]
+    },
+    "S02": {
+      "name": "Account",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 700,
+          "y": 384,
+          "w": 420,
+          "h": 55,
+          "to": "S03",
+          "label": "Continue with Apple"
+        },
+        {
+          "x": 700,
+          "y": 454,
+          "w": 420,
+          "h": 55,
+          "to": "S03",
+          "label": "Continue with Google"
+        }
+      ]
+    },
+    "S03": {
+      "name": "Business setup",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 722,
+          "y": 667,
+          "w": 272,
+          "h": 48,
+          "to": "S05",
+          "label": "Save and create your card"
+        }
+      ]
+    },
+    "S10": {
+      "name": "Join a program",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 690,
+          "y": 402,
+          "w": 437,
+          "h": 55,
+          "to": "S11-new",
+          "label": "Continue with Apple"
+        },
+        {
+          "x": 690,
+          "y": 472,
+          "w": 437,
+          "h": 55,
+          "to": "S11-new",
+          "label": "Continue with Google"
+        }
+      ]
+    },
+    "S11": {
+      "name": "My card",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 689,
+          "y": 596,
+          "w": 439,
+          "h": 48,
+          "to": "S12",
+          "label": "Save to wallet"
+        },
+        {
+          "x": 689,
+          "y": 661,
+          "w": 439,
+          "h": 48,
+          "to": "S13",
+          "label": "Card preferences"
+        }
+      ]
+    },
+    "S11-ready": {
+      "name": "Reward ready",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 689,
+          "y": 596,
+          "w": 439,
+          "h": 48,
+          "to": "S11-code",
+          "label": "Claim free coffee"
+        },
+        {
+          "x": 689,
+          "y": 661,
+          "w": 439,
+          "h": 48,
+          "to": "S12-ready",
+          "label": "Save to wallet"
+        }
+      ]
+    },
+    "S11-new": {
+      "name": "New member",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 689,
+          "y": 596,
+          "w": 439,
+          "h": 48,
+          "to": "S12-new",
+          "label": "Save to wallet"
+        },
+        {
+          "x": 689,
+          "y": 661,
+          "w": 439,
+          "h": 48,
+          "to": "S13",
+          "label": "Card preferences"
+        }
+      ]
+    },
+    "S12": {
+      "name": "Save to wallet",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 100,
+          "y": 125,
+          "w": 124,
+          "h": 44,
+          "to": "S11",
+          "label": "Back"
+        },
+        {
+          "x": 689,
+          "y": 332,
+          "w": 439,
+          "h": 55,
+          "to": "S11",
+          "label": "Add to Apple Wallet"
+        },
+        {
+          "x": 689,
+          "y": 403,
+          "w": 439,
+          "h": 55,
+          "to": "S11",
+          "label": "Add to Google Wallet"
+        },
+        {
+          "x": 689,
+          "y": 474,
+          "w": 439,
+          "h": 52,
+          "to": "S11",
+          "label": "Keep using the web card"
+        }
+      ]
+    },
+    "S12-ready": {
+      "name": "Save to wallet · earned",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 100,
+          "y": 125,
+          "w": 124,
+          "h": 44,
+          "to": "S11-ready",
+          "label": "Back"
+        },
+        {
+          "x": 689,
+          "y": 332,
+          "w": 439,
+          "h": 55,
+          "to": "S11-ready",
+          "label": "Add to Apple Wallet"
+        },
+        {
+          "x": 689,
+          "y": 403,
+          "w": 439,
+          "h": 55,
+          "to": "S11-ready",
+          "label": "Add to Google Wallet"
+        },
+        {
+          "x": 689,
+          "y": 474,
+          "w": 439,
+          "h": 52,
+          "to": "S11-ready",
+          "label": "Keep using the web card"
+        }
+      ]
+    },
+    "S12-new": {
+      "name": "Save to wallet · new",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 100,
+          "y": 125,
+          "w": 124,
+          "h": 44,
+          "to": "S11-new",
+          "label": "Back"
+        },
+        {
+          "x": 689,
+          "y": 332,
+          "w": 439,
+          "h": 55,
+          "to": "S11-new",
+          "label": "Add to Apple Wallet"
+        },
+        {
+          "x": 689,
+          "y": 403,
+          "w": 439,
+          "h": 55,
+          "to": "S11-new",
+          "label": "Add to Google Wallet"
+        },
+        {
+          "x": 689,
+          "y": 474,
+          "w": 439,
+          "h": 52,
+          "to": "S11-new",
+          "label": "Keep using the web card"
+        }
+      ]
+    },
+    "S11-birthday": {
+      "name": "Birthday gift",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 689,
+          "y": 596,
+          "w": 439,
+          "h": 48,
+          "to": "S11-gift-code",
+          "label": "Claim birthday gift"
+        },
+        {
+          "x": 689,
+          "y": 661,
+          "w": 439,
+          "h": 48,
+          "to": "S13",
+          "label": "Card preferences"
+        }
+      ]
+    },
+    "S11-code": {
+      "name": "Reward code",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 100,
+          "y": 125,
+          "w": 124,
+          "h": 44,
+          "to": "S11-ready",
+          "label": "Back"
+        },
+        {
+          "x": 689,
+          "y": 661,
+          "w": 439,
+          "h": 48,
+          "to": "S11-ready",
+          "label": "Close code"
+        }
+      ]
+    },
+    "S11-gift-code": {
+      "name": "Birthday code",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 100,
+          "y": 125,
+          "w": 124,
+          "h": 44,
+          "to": "S11-birthday",
+          "label": "Back"
+        },
+        {
+          "x": 689,
+          "y": 661,
+          "w": 439,
+          "h": 48,
+          "to": "S11-birthday",
+          "label": "Close code"
+        }
+      ]
+    },
+    "S11-expired": {
+      "name": "Expired code",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 100,
+          "y": 125,
+          "w": 124,
+          "h": 44,
+          "to": "S11-ready",
+          "label": "Back"
+        },
+        {
+          "x": 689,
+          "y": 596,
+          "w": 439,
+          "h": 48,
+          "to": "S11-code",
+          "label": "Get a new code"
+        },
+        {
+          "x": 689,
+          "y": 661,
+          "w": 439,
+          "h": 48,
+          "to": "S11-ready",
+          "label": "Back to my card"
+        }
+      ]
+    },
+    "S13": {
+      "name": "Preferences",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 100,
+          "y": 125,
+          "w": 124,
+          "h": 44,
+          "to": "S11",
+          "label": "Back"
+        },
+        {
+          "x": 689,
+          "y": 453,
+          "w": 439,
+          "h": 61,
+          "to": "S20",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 689,
+          "y": 671,
+          "w": 439,
+          "h": 48,
+          "to": "S11",
+          "label": "Save preferences"
+        }
+      ]
+    },
+    "S20": {
+      "name": "Nearby reminders",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 100,
+          "y": 125,
+          "w": 124,
+          "h": 44,
+          "to": "S13",
+          "label": "Back"
+        },
+        {
+          "x": 689,
+          "y": 404,
+          "w": 439,
+          "h": 61,
+          "to": "S20-on",
+          "label": "Remind me nearby"
+        },
+        {
+          "x": 689,
+          "y": 669,
+          "w": 439,
+          "h": 48,
+          "to": "S13",
+          "label": "Save preference"
+        }
+      ]
+    },
+    "S13-on": {
+      "name": "Preferences saved",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 100,
+          "y": 125,
+          "w": 124,
+          "h": 44,
+          "to": "S11",
+          "label": "Back"
+        },
+        {
+          "x": 689,
+          "y": 453,
+          "w": 439,
+          "h": 61,
+          "to": "S20-on",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 689,
+          "y": 671,
+          "w": 439,
+          "h": 48,
+          "to": "S11",
+          "label": "Save preferences"
+        }
+      ]
+    },
+    "S20-on": {
+      "name": "Nearby reminders on",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 100,
+          "y": 125,
+          "w": 124,
+          "h": 44,
+          "to": "S13",
+          "label": "Back"
+        },
+        {
+          "x": 689,
+          "y": 404,
+          "w": 439,
+          "h": 61,
+          "to": "S20",
+          "label": "Remind me nearby"
+        },
+        {
+          "x": 689,
+          "y": 669,
+          "w": 439,
+          "h": 48,
+          "to": "S13-on",
+          "label": "Save preference"
+        }
+      ]
+    },
+    "S07": {
+      "name": "At the counter",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 14,
+          "y": 137,
+          "w": 206,
+          "h": 42,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 14,
+          "y": 231,
+          "w": 206,
+          "h": 42,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 14,
+          "y": 278,
+          "w": 206,
+          "h": 42,
+          "to": "S05",
+          "label": "Card editor"
+        },
+        {
+          "x": 14,
+          "y": 325,
+          "w": 206,
+          "h": 42,
+          "to": "S06",
+          "label": "QR code & NFC"
+        },
+        {
+          "x": 14,
+          "y": 372,
+          "w": 206,
+          "h": 42,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 14,
+          "y": 419,
+          "w": 206,
+          "h": 42,
+          "to": "S14",
+          "label": "Campaigns"
+        },
+        {
+          "x": 14,
+          "y": 512,
+          "w": 206,
+          "h": 42,
+          "to": "S09",
+          "label": "Team and sites"
+        },
+        {
+          "x": 14,
+          "y": 559,
+          "w": 206,
+          "h": 42,
+          "to": "S15",
+          "label": "Billing"
+        },
+        {
+          "x": 14,
+          "y": 606,
+          "w": 206,
+          "h": 42,
+          "to": "S16",
+          "label": "Settings"
+        },
+        {
+          "x": 27,
+          "y": 777,
+          "w": 172,
+          "h": 40,
+          "to": "S15",
+          "label": "View plans"
+        },
+        {
+          "x": 307,
+          "y": 593,
+          "w": 402,
+          "h": 54,
+          "to": "S07-stamp",
+          "label": "Scan card"
+        },
+        {
+          "x": 307,
+          "y": 663,
+          "w": 402,
+          "h": 54,
+          "to": "S07-lookup",
+          "label": "Enter reference"
+        },
+        {
+          "x": 803,
+          "y": 593,
+          "w": 402,
+          "h": 54,
+          "to": "S07-redeem",
+          "label": "Scan reward code"
+        },
+        {
+          "x": 803,
+          "y": 663,
+          "w": 402,
+          "h": 54,
+          "to": "S07-key",
+          "label": "Enter reward code"
+        }
+      ]
+    },
+    "S07-lookup": {
+      "name": "Find a member",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 14,
+          "y": 137,
+          "w": 206,
+          "h": 42,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 14,
+          "y": 184,
+          "w": 206,
+          "h": 42,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 14,
+          "y": 231,
+          "w": 206,
+          "h": 42,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 14,
+          "y": 278,
+          "w": 206,
+          "h": 42,
+          "to": "S05",
+          "label": "Card editor"
+        },
+        {
+          "x": 14,
+          "y": 325,
+          "w": 206,
+          "h": 42,
+          "to": "S06",
+          "label": "QR code & NFC"
+        },
+        {
+          "x": 14,
+          "y": 372,
+          "w": 206,
+          "h": 42,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 14,
+          "y": 419,
+          "w": 206,
+          "h": 42,
+          "to": "S14",
+          "label": "Campaigns"
+        },
+        {
+          "x": 14,
+          "y": 512,
+          "w": 206,
+          "h": 42,
+          "to": "S09",
+          "label": "Team and sites"
+        },
+        {
+          "x": 14,
+          "y": 559,
+          "w": 206,
+          "h": 42,
+          "to": "S15",
+          "label": "Billing"
+        },
+        {
+          "x": 14,
+          "y": 606,
+          "w": 206,
+          "h": 42,
+          "to": "S16",
+          "label": "Settings"
+        },
+        {
+          "x": 27,
+          "y": 777,
+          "w": 172,
+          "h": 40,
+          "to": "S15",
+          "label": "View plans"
+        },
+        {
+          "x": 1066,
+          "y": 125,
+          "w": 174,
+          "h": 48,
+          "to": "S07",
+          "label": "Back to counter"
+        },
+        {
+          "x": 305,
+          "y": 623,
+          "w": 454,
+          "h": 48,
+          "to": "S07-stamp",
+          "label": "Look up card"
+        }
+      ]
+    },
+    "S07-key": {
+      "name": "Enter reward code",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 14,
+          "y": 137,
+          "w": 206,
+          "h": 42,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 14,
+          "y": 184,
+          "w": 206,
+          "h": 42,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 14,
+          "y": 231,
+          "w": 206,
+          "h": 42,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 14,
+          "y": 278,
+          "w": 206,
+          "h": 42,
+          "to": "S05",
+          "label": "Card editor"
+        },
+        {
+          "x": 14,
+          "y": 325,
+          "w": 206,
+          "h": 42,
+          "to": "S06",
+          "label": "QR code & NFC"
+        },
+        {
+          "x": 14,
+          "y": 372,
+          "w": 206,
+          "h": 42,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 14,
+          "y": 419,
+          "w": 206,
+          "h": 42,
+          "to": "S14",
+          "label": "Campaigns"
+        },
+        {
+          "x": 14,
+          "y": 512,
+          "w": 206,
+          "h": 42,
+          "to": "S09",
+          "label": "Team and sites"
+        },
+        {
+          "x": 14,
+          "y": 559,
+          "w": 206,
+          "h": 42,
+          "to": "S15",
+          "label": "Billing"
+        },
+        {
+          "x": 14,
+          "y": 606,
+          "w": 206,
+          "h": 42,
+          "to": "S16",
+          "label": "Settings"
+        },
+        {
+          "x": 27,
+          "y": 777,
+          "w": 172,
+          "h": 40,
+          "to": "S15",
+          "label": "View plans"
+        },
+        {
+          "x": 1066,
+          "y": 125,
+          "w": 174,
+          "h": 48,
+          "to": "S07",
+          "label": "Back to counter"
+        },
+        {
+          "x": 305,
+          "y": 623,
+          "w": 454,
+          "h": 48,
+          "to": "S07-redeem",
+          "label": "Check reward"
+        }
+      ]
+    },
+    "S07-missing": {
+      "name": "No matching member",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 14,
+          "y": 137,
+          "w": 206,
+          "h": 42,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 14,
+          "y": 184,
+          "w": 206,
+          "h": 42,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 14,
+          "y": 231,
+          "w": 206,
+          "h": 42,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 14,
+          "y": 278,
+          "w": 206,
+          "h": 42,
+          "to": "S05",
+          "label": "Card editor"
+        },
+        {
+          "x": 14,
+          "y": 325,
+          "w": 206,
+          "h": 42,
+          "to": "S06",
+          "label": "QR code & NFC"
+        },
+        {
+          "x": 14,
+          "y": 372,
+          "w": 206,
+          "h": 42,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 14,
+          "y": 419,
+          "w": 206,
+          "h": 42,
+          "to": "S14",
+          "label": "Campaigns"
+        },
+        {
+          "x": 14,
+          "y": 512,
+          "w": 206,
+          "h": 42,
+          "to": "S09",
+          "label": "Team and sites"
+        },
+        {
+          "x": 14,
+          "y": 559,
+          "w": 206,
+          "h": 42,
+          "to": "S15",
+          "label": "Billing"
+        },
+        {
+          "x": 14,
+          "y": 606,
+          "w": 206,
+          "h": 42,
+          "to": "S16",
+          "label": "Settings"
+        },
+        {
+          "x": 27,
+          "y": 777,
+          "w": 172,
+          "h": 40,
+          "to": "S15",
+          "label": "View plans"
+        },
+        {
+          "x": 1066,
+          "y": 125,
+          "w": 174,
+          "h": 48,
+          "to": "S07",
+          "label": "Back to counter"
+        },
+        {
+          "x": 305,
+          "y": 623,
+          "w": 454,
+          "h": 48,
+          "to": "S07-lookup",
+          "label": "Edit reference"
+        }
+      ]
+    },
+    "S07-denied": {
+      "name": "Camera unavailable",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 14,
+          "y": 137,
+          "w": 206,
+          "h": 42,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 14,
+          "y": 184,
+          "w": 206,
+          "h": 42,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 14,
+          "y": 231,
+          "w": 206,
+          "h": 42,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 14,
+          "y": 278,
+          "w": 206,
+          "h": 42,
+          "to": "S05",
+          "label": "Card editor"
+        },
+        {
+          "x": 14,
+          "y": 325,
+          "w": 206,
+          "h": 42,
+          "to": "S06",
+          "label": "QR code & NFC"
+        },
+        {
+          "x": 14,
+          "y": 372,
+          "w": 206,
+          "h": 42,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 14,
+          "y": 419,
+          "w": 206,
+          "h": 42,
+          "to": "S14",
+          "label": "Campaigns"
+        },
+        {
+          "x": 14,
+          "y": 512,
+          "w": 206,
+          "h": 42,
+          "to": "S09",
+          "label": "Team and sites"
+        },
+        {
+          "x": 14,
+          "y": 559,
+          "w": 206,
+          "h": 42,
+          "to": "S15",
+          "label": "Billing"
+        },
+        {
+          "x": 14,
+          "y": 606,
+          "w": 206,
+          "h": 42,
+          "to": "S16",
+          "label": "Settings"
+        },
+        {
+          "x": 27,
+          "y": 777,
+          "w": 172,
+          "h": 40,
+          "to": "S15",
+          "label": "View plans"
+        },
+        {
+          "x": 1066,
+          "y": 125,
+          "w": 174,
+          "h": 48,
+          "to": "S07",
+          "label": "Back to counter"
+        },
+        {
+          "x": 305,
+          "y": 623,
+          "w": 454,
+          "h": 48,
+          "to": "S07",
+          "label": "Return to scanner"
+        },
+        {
+          "x": 848,
+          "y": 557,
+          "w": 359,
+          "h": 48,
+          "to": "S07-lookup",
+          "label": "Enter reference"
+        },
+        {
+          "x": 848,
+          "y": 623,
+          "w": 359,
+          "h": 48,
+          "to": "S07-key",
+          "label": "Enter reward code"
+        }
+      ]
+    },
+    "S07-stamp": {
+      "name": "Confirm paid visit",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 14,
+          "y": 137,
+          "w": 206,
+          "h": 42,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 14,
+          "y": 184,
+          "w": 206,
+          "h": 42,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 14,
+          "y": 231,
+          "w": 206,
+          "h": 42,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 14,
+          "y": 278,
+          "w": 206,
+          "h": 42,
+          "to": "S05",
+          "label": "Card editor"
+        },
+        {
+          "x": 14,
+          "y": 325,
+          "w": 206,
+          "h": 42,
+          "to": "S06",
+          "label": "QR code & NFC"
+        },
+        {
+          "x": 14,
+          "y": 372,
+          "w": 206,
+          "h": 42,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 14,
+          "y": 419,
+          "w": 206,
+          "h": 42,
+          "to": "S14",
+          "label": "Campaigns"
+        },
+        {
+          "x": 14,
+          "y": 512,
+          "w": 206,
+          "h": 42,
+          "to": "S09",
+          "label": "Team and sites"
+        },
+        {
+          "x": 14,
+          "y": 559,
+          "w": 206,
+          "h": 42,
+          "to": "S15",
+          "label": "Billing"
+        },
+        {
+          "x": 14,
+          "y": 606,
+          "w": 206,
+          "h": 42,
+          "to": "S16",
+          "label": "Settings"
+        },
+        {
+          "x": 27,
+          "y": 777,
+          "w": 172,
+          "h": 40,
+          "to": "S15",
+          "label": "View plans"
+        },
+        {
+          "x": 1066,
+          "y": 125,
+          "w": 174,
+          "h": 48,
+          "to": "S07",
+          "label": "Back to counter"
+        },
+        {
+          "x": 305,
+          "y": 662,
+          "w": 250,
+          "h": 48,
+          "to": "S07-stamp-done",
+          "label": "Add stamp"
+        },
+        {
+          "x": 566,
+          "y": 662,
+          "w": 147,
+          "h": 48,
+          "to": "S07",
+          "label": "Cancel"
+        }
+      ]
+    },
+    "S07-stamp-done": {
+      "name": "Stamp added",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 14,
+          "y": 137,
+          "w": 206,
+          "h": 42,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 14,
+          "y": 184,
+          "w": 206,
+          "h": 42,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 14,
+          "y": 231,
+          "w": 206,
+          "h": 42,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 14,
+          "y": 278,
+          "w": 206,
+          "h": 42,
+          "to": "S05",
+          "label": "Card editor"
+        },
+        {
+          "x": 14,
+          "y": 325,
+          "w": 206,
+          "h": 42,
+          "to": "S06",
+          "label": "QR code & NFC"
+        },
+        {
+          "x": 14,
+          "y": 372,
+          "w": 206,
+          "h": 42,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 14,
+          "y": 419,
+          "w": 206,
+          "h": 42,
+          "to": "S14",
+          "label": "Campaigns"
+        },
+        {
+          "x": 14,
+          "y": 512,
+          "w": 206,
+          "h": 42,
+          "to": "S09",
+          "label": "Team and sites"
+        },
+        {
+          "x": 14,
+          "y": 559,
+          "w": 206,
+          "h": 42,
+          "to": "S15",
+          "label": "Billing"
+        },
+        {
+          "x": 14,
+          "y": 606,
+          "w": 206,
+          "h": 42,
+          "to": "S16",
+          "label": "Settings"
+        },
+        {
+          "x": 27,
+          "y": 777,
+          "w": 172,
+          "h": 40,
+          "to": "S15",
+          "label": "View plans"
+        },
+        {
+          "x": 1066,
+          "y": 125,
+          "w": 174,
+          "h": 48,
+          "to": "S07",
+          "label": "Back to counter"
+        },
+        {
+          "x": 305,
+          "y": 649,
+          "w": 408,
+          "h": 53,
+          "to": "S07",
+          "label": "Next customer"
+        }
+      ]
+    },
+    "S07-redeem": {
+      "name": "Confirm reward",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 14,
+          "y": 137,
+          "w": 206,
+          "h": 42,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 14,
+          "y": 184,
+          "w": 206,
+          "h": 42,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 14,
+          "y": 231,
+          "w": 206,
+          "h": 42,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 14,
+          "y": 278,
+          "w": 206,
+          "h": 42,
+          "to": "S05",
+          "label": "Card editor"
+        },
+        {
+          "x": 14,
+          "y": 325,
+          "w": 206,
+          "h": 42,
+          "to": "S06",
+          "label": "QR code & NFC"
+        },
+        {
+          "x": 14,
+          "y": 372,
+          "w": 206,
+          "h": 42,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 14,
+          "y": 419,
+          "w": 206,
+          "h": 42,
+          "to": "S14",
+          "label": "Campaigns"
+        },
+        {
+          "x": 14,
+          "y": 512,
+          "w": 206,
+          "h": 42,
+          "to": "S09",
+          "label": "Team and sites"
+        },
+        {
+          "x": 14,
+          "y": 559,
+          "w": 206,
+          "h": 42,
+          "to": "S15",
+          "label": "Billing"
+        },
+        {
+          "x": 14,
+          "y": 606,
+          "w": 206,
+          "h": 42,
+          "to": "S16",
+          "label": "Settings"
+        },
+        {
+          "x": 27,
+          "y": 777,
+          "w": 172,
+          "h": 40,
+          "to": "S15",
+          "label": "View plans"
+        },
+        {
+          "x": 1066,
+          "y": 125,
+          "w": 174,
+          "h": 48,
+          "to": "S07",
+          "label": "Back to counter"
+        },
+        {
+          "x": 305,
+          "y": 662,
+          "w": 250,
+          "h": 48,
+          "to": "S07-redeem-done",
+          "label": "Redeem reward"
+        },
+        {
+          "x": 566,
+          "y": 662,
+          "w": 147,
+          "h": 48,
+          "to": "S07",
+          "label": "Cancel"
+        }
+      ]
+    },
+    "S07-redeem-done": {
+      "name": "Reward redeemed",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 14,
+          "y": 137,
+          "w": 206,
+          "h": 42,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 14,
+          "y": 184,
+          "w": 206,
+          "h": 42,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 14,
+          "y": 231,
+          "w": 206,
+          "h": 42,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 14,
+          "y": 278,
+          "w": 206,
+          "h": 42,
+          "to": "S05",
+          "label": "Card editor"
+        },
+        {
+          "x": 14,
+          "y": 325,
+          "w": 206,
+          "h": 42,
+          "to": "S06",
+          "label": "QR code & NFC"
+        },
+        {
+          "x": 14,
+          "y": 372,
+          "w": 206,
+          "h": 42,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 14,
+          "y": 419,
+          "w": 206,
+          "h": 42,
+          "to": "S14",
+          "label": "Campaigns"
+        },
+        {
+          "x": 14,
+          "y": 512,
+          "w": 206,
+          "h": 42,
+          "to": "S09",
+          "label": "Team and sites"
+        },
+        {
+          "x": 14,
+          "y": 559,
+          "w": 206,
+          "h": 42,
+          "to": "S15",
+          "label": "Billing"
+        },
+        {
+          "x": 14,
+          "y": 606,
+          "w": 206,
+          "h": 42,
+          "to": "S16",
+          "label": "Settings"
+        },
+        {
+          "x": 27,
+          "y": 777,
+          "w": 172,
+          "h": 40,
+          "to": "S15",
+          "label": "View plans"
+        },
+        {
+          "x": 1066,
+          "y": 125,
+          "w": 174,
+          "h": 48,
+          "to": "S07",
+          "label": "Back to counter"
+        },
+        {
+          "x": 305,
+          "y": 649,
+          "w": 408,
+          "h": 53,
+          "to": "S07",
+          "label": "Next customer"
+        }
+      ]
+    },
+    "S07-gift": {
+      "name": "Confirm birthday gift",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 14,
+          "y": 137,
+          "w": 206,
+          "h": 42,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 14,
+          "y": 184,
+          "w": 206,
+          "h": 42,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 14,
+          "y": 231,
+          "w": 206,
+          "h": 42,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 14,
+          "y": 278,
+          "w": 206,
+          "h": 42,
+          "to": "S05",
+          "label": "Card editor"
+        },
+        {
+          "x": 14,
+          "y": 325,
+          "w": 206,
+          "h": 42,
+          "to": "S06",
+          "label": "QR code & NFC"
+        },
+        {
+          "x": 14,
+          "y": 372,
+          "w": 206,
+          "h": 42,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 14,
+          "y": 419,
+          "w": 206,
+          "h": 42,
+          "to": "S14",
+          "label": "Campaigns"
+        },
+        {
+          "x": 14,
+          "y": 512,
+          "w": 206,
+          "h": 42,
+          "to": "S09",
+          "label": "Team and sites"
+        },
+        {
+          "x": 14,
+          "y": 559,
+          "w": 206,
+          "h": 42,
+          "to": "S15",
+          "label": "Billing"
+        },
+        {
+          "x": 14,
+          "y": 606,
+          "w": 206,
+          "h": 42,
+          "to": "S16",
+          "label": "Settings"
+        },
+        {
+          "x": 27,
+          "y": 777,
+          "w": 172,
+          "h": 40,
+          "to": "S15",
+          "label": "View plans"
+        },
+        {
+          "x": 1066,
+          "y": 125,
+          "w": 174,
+          "h": 48,
+          "to": "S07",
+          "label": "Back to counter"
+        },
+        {
+          "x": 305,
+          "y": 662,
+          "w": 250,
+          "h": 48,
+          "to": "S07-gift-done",
+          "label": "Redeem birthday gift"
+        },
+        {
+          "x": 566,
+          "y": 662,
+          "w": 147,
+          "h": 48,
+          "to": "S07",
+          "label": "Cancel"
+        }
+      ]
+    },
+    "S07-gift-done": {
+      "name": "Gift redeemed",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 14,
+          "y": 137,
+          "w": 206,
+          "h": 42,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 14,
+          "y": 184,
+          "w": 206,
+          "h": 42,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 14,
+          "y": 231,
+          "w": 206,
+          "h": 42,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 14,
+          "y": 278,
+          "w": 206,
+          "h": 42,
+          "to": "S05",
+          "label": "Card editor"
+        },
+        {
+          "x": 14,
+          "y": 325,
+          "w": 206,
+          "h": 42,
+          "to": "S06",
+          "label": "QR code & NFC"
+        },
+        {
+          "x": 14,
+          "y": 372,
+          "w": 206,
+          "h": 42,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 14,
+          "y": 419,
+          "w": 206,
+          "h": 42,
+          "to": "S14",
+          "label": "Campaigns"
+        },
+        {
+          "x": 14,
+          "y": 512,
+          "w": 206,
+          "h": 42,
+          "to": "S09",
+          "label": "Team and sites"
+        },
+        {
+          "x": 14,
+          "y": 559,
+          "w": 206,
+          "h": 42,
+          "to": "S15",
+          "label": "Billing"
+        },
+        {
+          "x": 14,
+          "y": 606,
+          "w": 206,
+          "h": 42,
+          "to": "S16",
+          "label": "Settings"
+        },
+        {
+          "x": 27,
+          "y": 777,
+          "w": 172,
+          "h": 40,
+          "to": "S15",
+          "label": "View plans"
+        },
+        {
+          "x": 1066,
+          "y": 125,
+          "w": 174,
+          "h": 48,
+          "to": "S07",
+          "label": "Back to counter"
+        },
+        {
+          "x": 305,
+          "y": 649,
+          "w": 408,
+          "h": 53,
+          "to": "S07",
+          "label": "Next customer"
+        }
+      ]
+    },
+    "S21": {
+      "name": "Guest page",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 14,
+          "y": 137,
+          "w": 206,
+          "h": 42,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 14,
+          "y": 184,
+          "w": 206,
+          "h": 42,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 14,
+          "y": 231,
+          "w": 206,
+          "h": 42,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 14,
+          "y": 278,
+          "w": 206,
+          "h": 42,
+          "to": "S05",
+          "label": "Card editor"
+        },
+        {
+          "x": 14,
+          "y": 325,
+          "w": 206,
+          "h": 42,
+          "to": "S06",
+          "label": "QR code & NFC"
+        },
+        {
+          "x": 14,
+          "y": 372,
+          "w": 206,
+          "h": 42,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 14,
+          "y": 419,
+          "w": 206,
+          "h": 42,
+          "to": "S14",
+          "label": "Campaigns"
+        },
+        {
+          "x": 14,
+          "y": 512,
+          "w": 206,
+          "h": 42,
+          "to": "S09",
+          "label": "Team and sites"
+        },
+        {
+          "x": 14,
+          "y": 559,
+          "w": 206,
+          "h": 42,
+          "to": "S15",
+          "label": "Billing"
+        },
+        {
+          "x": 14,
+          "y": 606,
+          "w": 206,
+          "h": 42,
+          "to": "S16",
+          "label": "Settings"
+        },
+        {
+          "x": 27,
+          "y": 777,
+          "w": 172,
+          "h": 40,
+          "to": "S15",
+          "label": "View plans"
+        },
+        {
+          "x": 1035,
+          "y": 125,
+          "w": 205,
+          "h": 48,
+          "to": "S06",
+          "label": "Save and show QR"
+        },
+        {
+          "x": 298,
+          "y": 696,
+          "w": 445,
+          "h": 52,
+          "to": "S22",
+          "label": "Preview guest page"
+        },
+        {
+          "x": 815,
+          "y": 470,
+          "w": 399,
+          "h": 74,
+          "to": "S23",
+          "label": "View menu"
+        },
+        {
+          "x": 815,
+          "y": 561,
+          "w": 399,
+          "h": 74,
+          "to": "S24",
+          "label": "Guest Wi-Fi"
+        },
+        {
+          "x": 815,
+          "y": 652,
+          "w": 399,
+          "h": 74,
+          "to": "S22-review",
+          "label": "Leave a Google review"
+        }
+      ]
+    },
+    "S22": {
+      "name": "Guest shortcuts",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 668,
+          "y": 291,
+          "w": 462,
+          "h": 51,
+          "to": "S10",
+          "label": "Open loyalty card"
+        },
+        {
+          "x": 652,
+          "y": 376,
+          "w": 494,
+          "h": 74,
+          "to": "S23",
+          "label": "View menu"
+        },
+        {
+          "x": 652,
+          "y": 466,
+          "w": 494,
+          "h": 74,
+          "to": "S24",
+          "label": "Guest Wi-Fi"
+        },
+        {
+          "x": 652,
+          "y": 556,
+          "w": 494,
+          "h": 74,
+          "to": "S22-review",
+          "label": "Leave a Google review"
+        }
+      ]
+    },
+    "S23": {
+      "name": "Menu",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 643,
+          "y": 120,
+          "w": 55,
+          "h": 55,
+          "to": "S22",
+          "label": "Back to guest page"
+        }
+      ]
+    },
+    "S24": {
+      "name": "Guest Wi-Fi",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 643,
+          "y": 120,
+          "w": 55,
+          "h": 55,
+          "to": "S22",
+          "label": "Back to guest page"
+        },
+        {
+          "x": 652,
+          "y": 611,
+          "w": 456,
+          "h": 48,
+          "to": "S22",
+          "label": "Back to guest page"
+        }
+      ]
+    },
+    "S22-review": {
+      "name": "Google reviews",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 643,
+          "y": 120,
+          "w": 55,
+          "h": 55,
+          "to": "S22",
+          "label": "Back to guest page"
+        },
+        {
+          "x": 652,
+          "y": 531,
+          "w": 456,
+          "h": 48,
+          "to": "S22",
+          "label": "Back to guest page"
+        }
+      ]
+    }
+  },
+  "mobile": {
+    "Start": {
+      "name": "Explore NextOnUs",
+      "role": "Overview",
+      "links": [
+        {
+          "x": 20,
+          "y": 232,
+          "w": 350,
+          "h": 68,
+          "to": "S04",
+          "label": "Business dashboard"
+        },
+        {
+          "x": 20,
+          "y": 310,
+          "w": 350,
+          "h": 68,
+          "to": "S02",
+          "label": "Owner sign-in"
+        },
+        {
+          "x": 20,
+          "y": 388,
+          "w": 350,
+          "h": 68,
+          "to": "S10",
+          "label": "Join at the café"
+        },
+        {
+          "x": 20,
+          "y": 466,
+          "w": 350,
+          "h": 68,
+          "to": "S07",
+          "label": "Staff counter"
+        },
+        {
+          "x": 20,
+          "y": 544,
+          "w": 350,
+          "h": 68,
+          "to": "S11-ready",
+          "label": "Reward ready"
+        },
+        {
+          "x": 20,
+          "y": 622,
+          "w": 350,
+          "h": 68,
+          "to": "S11-birthday",
+          "label": "Birthday gift"
+        },
+        {
+          "x": 20,
+          "y": 700,
+          "w": 350,
+          "h": 68,
+          "to": "S13",
+          "label": "Card preferences"
+        },
+        {
+          "x": 15,
+          "y": 781,
+          "w": 158,
+          "h": 50,
+          "to": "S17",
+          "label": "Admin support"
+        },
+        {
+          "x": 182,
+          "y": 780,
+          "w": 197,
+          "h": 54,
+          "to": "Menu",
+          "label": "More screens"
+        }
+      ]
+    },
+    "Menu": {
+      "name": "Workspace menu",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 327,
+          "y": 13,
+          "w": 54,
+          "h": 54,
+          "to": "S04",
+          "label": "Close"
+        },
+        {
+          "x": 13,
+          "y": 81,
+          "w": 366,
+          "h": 56,
+          "to": "S04",
+          "label": "Dashboard"
+        },
+        {
+          "x": 13,
+          "y": 137,
+          "w": 366,
+          "h": 56,
+          "to": "S05",
+          "label": "Card editor"
+        },
+        {
+          "x": 13,
+          "y": 193,
+          "w": 366,
+          "h": 56,
+          "to": "S06",
+          "label": "QR code & NFC"
+        },
+        {
+          "x": 13,
+          "y": 249,
+          "w": 366,
+          "h": 56,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 13,
+          "y": 305,
+          "w": 366,
+          "h": 56,
+          "to": "S09",
+          "label": "Team and sites"
+        },
+        {
+          "x": 13,
+          "y": 361,
+          "w": 366,
+          "h": 56,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 13,
+          "y": 417,
+          "w": 366,
+          "h": 56,
+          "to": "S14",
+          "label": "Campaigns"
+        },
+        {
+          "x": 13,
+          "y": 473,
+          "w": 366,
+          "h": 56,
+          "to": "S15",
+          "label": "Billing"
+        },
+        {
+          "x": 13,
+          "y": 529,
+          "w": 366,
+          "h": 56,
+          "to": "S16",
+          "label": "Settings"
+        },
+        {
+          "x": 13,
+          "y": 585,
+          "w": 366,
+          "h": 56,
+          "to": "S01",
+          "label": "Public site"
+        },
+        {
+          "x": 13,
+          "y": 641,
+          "w": 366,
+          "h": 56,
+          "to": "S07-gift",
+          "label": "Birthday at the till"
+        },
+        {
+          "x": 13,
+          "y": 697,
+          "w": 366,
+          "h": 56,
+          "to": "S11",
+          "label": "Member card"
+        },
+        {
+          "x": 0,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 78,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 156,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 234,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S05",
+          "label": "Card"
+        }
+      ]
+    },
+    "S01": {
+      "name": "Public site",
+      "role": "Visitor",
+      "links": [
+        {
+          "x": 273,
+          "y": 18,
+          "w": 96,
+          "h": 48,
+          "to": "S02",
+          "label": "Sign in"
+        },
+        {
+          "x": 20,
+          "y": 623,
+          "w": 350,
+          "h": 54,
+          "to": "S02",
+          "label": "Try two months free"
+        },
+        {
+          "x": 20,
+          "y": 690,
+          "w": 350,
+          "h": 54,
+          "to": "S10",
+          "label": "See a sample card"
+        },
+        {
+          "x": 20,
+          "y": 758,
+          "w": 350,
+          "h": 48,
+          "to": "S15",
+          "label": "Compare plans"
+        }
+      ]
+    },
+    "S04": {
+      "name": "Overview",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 266,
+          "y": 10,
+          "w": 54,
+          "h": 56,
+          "to": "S06",
+          "label": "Display QR code"
+        },
+        {
+          "x": 324,
+          "y": 10,
+          "w": 54,
+          "h": 56,
+          "to": "Menu",
+          "label": "Navigation"
+        },
+        {
+          "x": 34,
+          "y": 193,
+          "w": 157,
+          "h": 48,
+          "to": "S07",
+          "label": "Open counter"
+        },
+        {
+          "x": 18,
+          "y": 314,
+          "w": 112,
+          "h": 101,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 139,
+          "y": 314,
+          "w": 112,
+          "h": 101,
+          "to": "S08",
+          "label": "Paid visits"
+        },
+        {
+          "x": 260,
+          "y": 314,
+          "w": 112,
+          "h": 101,
+          "to": "S08",
+          "label": "Rewards used"
+        },
+        {
+          "x": 272,
+          "y": 623,
+          "w": 104,
+          "h": 55,
+          "to": "S08",
+          "label": "View all"
+        },
+        {
+          "x": 20,
+          "y": 684,
+          "w": 350,
+          "h": 61,
+          "to": "S08",
+          "label": "Sofia R."
+        },
+        {
+          "x": 78,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 156,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 234,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S05",
+          "label": "Card"
+        },
+        {
+          "x": 312,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "Menu",
+          "label": "More"
+        }
+      ]
+    },
+    "S05": {
+      "name": "Card editor",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 327,
+          "y": 14,
+          "w": 54,
+          "h": 54,
+          "to": "Menu",
+          "label": "Navigation"
+        },
+        {
+          "x": 20,
+          "y": 701,
+          "w": 350,
+          "h": 48,
+          "to": "S21",
+          "label": "Publish card"
+        },
+        {
+          "x": 0,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 78,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 156,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 312,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "Menu",
+          "label": "More"
+        }
+      ]
+    },
+    "S06": {
+      "name": "QR code & NFC",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 327,
+          "y": 14,
+          "w": 54,
+          "h": 54,
+          "to": "Menu",
+          "label": "Navigation"
+        },
+        {
+          "x": 20,
+          "y": 572,
+          "w": 350,
+          "h": 48,
+          "to": "S22",
+          "label": "Preview guest page"
+        },
+        {
+          "x": 20,
+          "y": 637,
+          "w": 350,
+          "h": 48,
+          "to": "S21",
+          "label": "Edit guest page"
+        },
+        {
+          "x": 0,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 78,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 156,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 234,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S05",
+          "label": "Card"
+        },
+        {
+          "x": 312,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "Menu",
+          "label": "More"
+        }
+      ]
+    },
+    "S08": {
+      "name": "Members",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 327,
+          "y": 14,
+          "w": 54,
+          "h": 54,
+          "to": "Menu",
+          "label": "Navigation"
+        },
+        {
+          "x": 20,
+          "y": 692,
+          "w": 350,
+          "h": 48,
+          "to": "S07",
+          "label": "Open counter"
+        },
+        {
+          "x": 0,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 156,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 234,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S05",
+          "label": "Card"
+        },
+        {
+          "x": 312,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "Menu",
+          "label": "More"
+        }
+      ]
+    },
+    "S09": {
+      "name": "Team and sites",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 327,
+          "y": 14,
+          "w": 54,
+          "h": 54,
+          "to": "Menu",
+          "label": "Navigation"
+        },
+        {
+          "x": 20,
+          "y": 693,
+          "w": 350,
+          "h": 48,
+          "to": "S19",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 0,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 78,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 156,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 234,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S05",
+          "label": "Card"
+        },
+        {
+          "x": 312,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "Menu",
+          "label": "More"
+        }
+      ]
+    },
+    "S19": {
+      "name": "Nearby reminders",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 327,
+          "y": 14,
+          "w": 54,
+          "h": 54,
+          "to": "Menu",
+          "label": "Navigation"
+        },
+        {
+          "x": 20,
+          "y": 632,
+          "w": 350,
+          "h": 48,
+          "to": "S20",
+          "label": "View customer preference"
+        },
+        {
+          "x": 20,
+          "y": 693,
+          "w": 350,
+          "h": 48,
+          "to": "S04",
+          "label": "Save settings"
+        },
+        {
+          "x": 0,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 78,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 156,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 234,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S05",
+          "label": "Card"
+        },
+        {
+          "x": 312,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "Menu",
+          "label": "More"
+        }
+      ]
+    },
+    "S14": {
+      "name": "New campaign",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 327,
+          "y": 14,
+          "w": 54,
+          "h": 54,
+          "to": "Menu",
+          "label": "Navigation"
+        },
+        {
+          "x": 0,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 78,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 156,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 234,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S05",
+          "label": "Card"
+        },
+        {
+          "x": 312,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "Menu",
+          "label": "More"
+        }
+      ]
+    },
+    "S15": {
+      "name": "Plans and billing",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 327,
+          "y": 14,
+          "w": 54,
+          "h": 54,
+          "to": "Menu",
+          "label": "Navigation"
+        },
+        {
+          "x": 0,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 78,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 156,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 234,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S05",
+          "label": "Card"
+        },
+        {
+          "x": 312,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "Menu",
+          "label": "More"
+        }
+      ]
+    },
+    "S16": {
+      "name": "Settings",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 327,
+          "y": 14,
+          "w": 54,
+          "h": 54,
+          "to": "Menu",
+          "label": "Navigation"
+        },
+        {
+          "x": 20,
+          "y": 463,
+          "w": 350,
+          "h": 61,
+          "to": "S09",
+          "label": "Manage team access"
+        },
+        {
+          "x": 20,
+          "y": 550,
+          "w": 350,
+          "h": 61,
+          "to": "S15",
+          "label": "Subscription"
+        },
+        {
+          "x": 20,
+          "y": 678,
+          "w": 350,
+          "h": 48,
+          "to": "S04",
+          "label": "Save changes"
+        },
+        {
+          "x": 0,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 78,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S08",
+          "label": "Members"
+        },
+        {
+          "x": 156,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S07",
+          "label": "Counter"
+        },
+        {
+          "x": 234,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "S05",
+          "label": "Card"
+        },
+        {
+          "x": 312,
+          "y": 767,
+          "w": 78,
+          "h": 74,
+          "to": "Menu",
+          "label": "More"
+        }
+      ]
+    },
+    "S17": {
+      "name": "Admin overview",
+      "role": "Platform admin",
+      "links": [
+        {
+          "x": 327,
+          "y": 14,
+          "w": 54,
+          "h": 54,
+          "to": "Start",
+          "label": "Back"
+        },
+        {
+          "x": 20,
+          "y": 154,
+          "w": 350,
+          "h": 48,
+          "to": "S18",
+          "label": "Business support"
+        },
+        {
+          "x": 20,
+          "y": 549,
+          "w": 350,
+          "h": 61,
+          "to": "S18",
+          "label": "Wallet updates"
+        }
+      ]
+    },
+    "S18": {
+      "name": "Business support",
+      "role": "Platform admin",
+      "links": [
+        {
+          "x": 327,
+          "y": 14,
+          "w": 54,
+          "h": 54,
+          "to": "S17",
+          "label": "Back"
+        },
+        {
+          "x": 20,
+          "y": 737,
+          "w": 350,
+          "h": 48,
+          "to": "S17",
+          "label": "Return to overview"
+        }
+      ]
+    },
+    "S11": {
+      "name": "My card",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 332,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S13",
+          "label": "Preferences"
+        },
+        {
+          "x": 20,
+          "y": 685,
+          "w": 350,
+          "h": 48,
+          "to": "S12",
+          "label": "Save to wallet"
+        },
+        {
+          "x": 20,
+          "y": 747,
+          "w": 350,
+          "h": 48,
+          "to": "S13",
+          "label": "Card preferences"
+        }
+      ]
+    },
+    "S11-new": {
+      "name": "New member",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 332,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S13",
+          "label": "Preferences"
+        },
+        {
+          "x": 20,
+          "y": 685,
+          "w": 350,
+          "h": 48,
+          "to": "S12-new",
+          "label": "Save to wallet"
+        },
+        {
+          "x": 20,
+          "y": 747,
+          "w": 350,
+          "h": 48,
+          "to": "S13",
+          "label": "Card preferences"
+        }
+      ]
+    },
+    "S11-ready": {
+      "name": "Reward ready",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 332,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S13",
+          "label": "Preferences"
+        },
+        {
+          "x": 20,
+          "y": 685,
+          "w": 350,
+          "h": 48,
+          "to": "S11-code",
+          "label": "Claim free coffee"
+        },
+        {
+          "x": 20,
+          "y": 747,
+          "w": 350,
+          "h": 48,
+          "to": "S12-ready",
+          "label": "Save to wallet"
+        }
+      ]
+    },
+    "S10": {
+      "name": "Join a program",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 20,
+          "y": 623,
+          "w": 350,
+          "h": 52,
+          "to": "S11-new",
+          "label": "Continue with Apple"
+        },
+        {
+          "x": 20,
+          "y": 688,
+          "w": 350,
+          "h": 52,
+          "to": "S11-new",
+          "label": "Continue with Google"
+        }
+      ]
+    },
+    "S12": {
+      "name": "Save to wallet",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 10,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S11",
+          "label": "Back"
+        },
+        {
+          "x": 332,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S13",
+          "label": "Preferences"
+        },
+        {
+          "x": 20,
+          "y": 474,
+          "w": 350,
+          "h": 54,
+          "to": "S11",
+          "label": "Add to Apple Wallet"
+        },
+        {
+          "x": 20,
+          "y": 542,
+          "w": 350,
+          "h": 54,
+          "to": "S11",
+          "label": "Add to Google Wallet"
+        },
+        {
+          "x": 20,
+          "y": 610,
+          "w": 350,
+          "h": 52,
+          "to": "S11",
+          "label": "Keep using the web card"
+        }
+      ]
+    },
+    "S13": {
+      "name": "Preferences",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 10,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S11",
+          "label": "Back"
+        },
+        {
+          "x": 20,
+          "y": 414,
+          "w": 350,
+          "h": 61,
+          "to": "S20",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 20,
+          "y": 761,
+          "w": 350,
+          "h": 48,
+          "to": "S11",
+          "label": "Save preferences"
+        }
+      ]
+    },
+    "S20": {
+      "name": "Nearby reminders",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 10,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S13",
+          "label": "Back"
+        },
+        {
+          "x": 20,
+          "y": 354,
+          "w": 350,
+          "h": 61,
+          "to": "S20-on",
+          "label": "Remind me nearby"
+        },
+        {
+          "x": 20,
+          "y": 750,
+          "w": 350,
+          "h": 48,
+          "to": "S13",
+          "label": "Save preference"
+        }
+      ]
+    },
+    "S20-on": {
+      "name": "Nearby reminders on",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 10,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S13",
+          "label": "Back"
+        },
+        {
+          "x": 20,
+          "y": 354,
+          "w": 350,
+          "h": 61,
+          "to": "S20",
+          "label": "Remind me nearby"
+        },
+        {
+          "x": 20,
+          "y": 750,
+          "w": 350,
+          "h": 48,
+          "to": "S13-on",
+          "label": "Save preference"
+        }
+      ]
+    },
+    "S13-on": {
+      "name": "Preferences saved",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 10,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S11",
+          "label": "Back"
+        },
+        {
+          "x": 20,
+          "y": 414,
+          "w": 350,
+          "h": 61,
+          "to": "S20-on",
+          "label": "Nearby reminders"
+        },
+        {
+          "x": 20,
+          "y": 761,
+          "w": 350,
+          "h": 48,
+          "to": "S11",
+          "label": "Save preferences"
+        }
+      ]
+    },
+    "S11-code": {
+      "name": "Reward code",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 10,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S11-ready",
+          "label": "Back"
+        },
+        {
+          "x": 20,
+          "y": 755,
+          "w": 350,
+          "h": 48,
+          "to": "S11-ready",
+          "label": "Close code"
+        }
+      ]
+    },
+    "S11-gift-code": {
+      "name": "Birthday code",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 10,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S11-birthday",
+          "label": "Back"
+        },
+        {
+          "x": 20,
+          "y": 755,
+          "w": 350,
+          "h": 48,
+          "to": "S11-birthday",
+          "label": "Close code"
+        }
+      ]
+    },
+    "S11-birthday": {
+      "name": "Birthday gift",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 332,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S13",
+          "label": "Preferences"
+        },
+        {
+          "x": 20,
+          "y": 665,
+          "w": 350,
+          "h": 48,
+          "to": "S11-gift-code",
+          "label": "Claim birthday gift"
+        },
+        {
+          "x": 20,
+          "y": 731,
+          "w": 350,
+          "h": 48,
+          "to": "S13",
+          "label": "Card preferences"
+        }
+      ]
+    },
+    "S07": {
+      "name": "Counter",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 332,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S04",
+          "label": "Overview"
+        },
+        {
+          "x": 20,
+          "y": 399,
+          "w": 350,
+          "h": 48,
+          "to": "S07-stamp",
+          "label": "Scan card"
+        },
+        {
+          "x": 20,
+          "y": 459,
+          "w": 350,
+          "h": 48,
+          "to": "S07-lookup",
+          "label": "Enter reference"
+        },
+        {
+          "x": 20,
+          "y": 686,
+          "w": 350,
+          "h": 48,
+          "to": "S07-redeem",
+          "label": "Scan reward code"
+        },
+        {
+          "x": 20,
+          "y": 746,
+          "w": 350,
+          "h": 48,
+          "to": "S07-key",
+          "label": "Enter reward code"
+        }
+      ]
+    },
+    "S07-lookup": {
+      "name": "Find a member",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 10,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S07",
+          "label": "Back"
+        },
+        {
+          "x": 20,
+          "y": 358,
+          "w": 350,
+          "h": 48,
+          "to": "S07-stamp",
+          "label": "Look up card"
+        },
+        {
+          "x": 20,
+          "y": 750,
+          "w": 350,
+          "h": 48,
+          "to": "S07",
+          "label": "Cancel"
+        }
+      ]
+    },
+    "S07-key": {
+      "name": "Enter reward code",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 10,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S07",
+          "label": "Back"
+        },
+        {
+          "x": 20,
+          "y": 358,
+          "w": 350,
+          "h": 48,
+          "to": "S07-redeem",
+          "label": "Check reward"
+        },
+        {
+          "x": 20,
+          "y": 750,
+          "w": 350,
+          "h": 48,
+          "to": "S07",
+          "label": "Cancel"
+        }
+      ]
+    },
+    "S07-stamp": {
+      "name": "Confirm paid visit",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 10,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S07",
+          "label": "Back"
+        },
+        {
+          "x": 20,
+          "y": 686,
+          "w": 350,
+          "h": 48,
+          "to": "S07-stamp-done",
+          "label": "Add stamp"
+        },
+        {
+          "x": 20,
+          "y": 746,
+          "w": 350,
+          "h": 48,
+          "to": "S07",
+          "label": "Cancel"
+        }
+      ]
+    },
+    "S07-stamp-done": {
+      "name": "Stamp added",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 10,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S07",
+          "label": "Back"
+        },
+        {
+          "x": 20,
+          "y": 745,
+          "w": 350,
+          "h": 48,
+          "to": "S07",
+          "label": "Next customer"
+        }
+      ]
+    },
+    "S07-redeem": {
+      "name": "Confirm reward",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 10,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S07",
+          "label": "Back"
+        },
+        {
+          "x": 20,
+          "y": 686,
+          "w": 350,
+          "h": 48,
+          "to": "S07-redeem-done",
+          "label": "Redeem reward"
+        },
+        {
+          "x": 20,
+          "y": 746,
+          "w": 350,
+          "h": 48,
+          "to": "S07",
+          "label": "Cancel"
+        }
+      ]
+    },
+    "S07-redeem-done": {
+      "name": "Reward redeemed",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 10,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S07",
+          "label": "Back"
+        },
+        {
+          "x": 20,
+          "y": 745,
+          "w": 350,
+          "h": 48,
+          "to": "S07",
+          "label": "Next customer"
+        }
+      ]
+    },
+    "S07-gift": {
+      "name": "Confirm birthday gift",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 10,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S07",
+          "label": "Back"
+        },
+        {
+          "x": 20,
+          "y": 686,
+          "w": 350,
+          "h": 48,
+          "to": "S07-gift-done",
+          "label": "Redeem birthday gift"
+        },
+        {
+          "x": 20,
+          "y": 746,
+          "w": 350,
+          "h": 48,
+          "to": "S07",
+          "label": "Cancel"
+        }
+      ]
+    },
+    "S07-gift-done": {
+      "name": "Gift redeemed",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 10,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S07",
+          "label": "Back"
+        },
+        {
+          "x": 20,
+          "y": 745,
+          "w": 350,
+          "h": 48,
+          "to": "S07",
+          "label": "Next customer"
+        }
+      ]
+    },
+    "S02": {
+      "name": "Account",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 23,
+          "y": 463,
+          "w": 344,
+          "h": 55,
+          "to": "S03",
+          "label": "Continue with Apple"
+        },
+        {
+          "x": 23,
+          "y": 532,
+          "w": 344,
+          "h": 55,
+          "to": "S03",
+          "label": "Continue with Google"
+        }
+      ]
+    },
+    "S03": {
+      "name": "Business setup",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 20,
+          "y": 740,
+          "w": 350,
+          "h": 48,
+          "to": "S05",
+          "label": "Save and create your card"
+        }
+      ]
+    },
+    "S12-new": {
+      "name": "Save to wallet · new",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 10,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S11-new",
+          "label": "Back"
+        },
+        {
+          "x": 20,
+          "y": 474,
+          "w": 350,
+          "h": 54,
+          "to": "S11-new",
+          "label": "Add to Apple Wallet"
+        },
+        {
+          "x": 20,
+          "y": 542,
+          "w": 350,
+          "h": 54,
+          "to": "S11-new",
+          "label": "Add to Google Wallet"
+        },
+        {
+          "x": 20,
+          "y": 610,
+          "w": 350,
+          "h": 52,
+          "to": "S11-new",
+          "label": "Keep using the web card"
+        }
+      ]
+    },
+    "S12-ready": {
+      "name": "Save to wallet · earned",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 10,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S11-ready",
+          "label": "Back"
+        },
+        {
+          "x": 20,
+          "y": 474,
+          "w": 350,
+          "h": 54,
+          "to": "S11-ready",
+          "label": "Add to Apple Wallet"
+        },
+        {
+          "x": 20,
+          "y": 542,
+          "w": 350,
+          "h": 54,
+          "to": "S11-ready",
+          "label": "Add to Google Wallet"
+        },
+        {
+          "x": 20,
+          "y": 610,
+          "w": 350,
+          "h": 52,
+          "to": "S11-ready",
+          "label": "Keep using the web card"
+        }
+      ]
+    },
+    "S07-denied": {
+      "name": "Camera unavailable",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 10,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S07",
+          "label": "Back"
+        },
+        {
+          "x": 20,
+          "y": 355,
+          "w": 350,
+          "h": 48,
+          "to": "S07",
+          "label": "Return to scanner"
+        },
+        {
+          "x": 20,
+          "y": 619,
+          "w": 350,
+          "h": 48,
+          "to": "S07-lookup",
+          "label": "Enter reference"
+        },
+        {
+          "x": 20,
+          "y": 682,
+          "w": 350,
+          "h": 48,
+          "to": "S07-key",
+          "label": "Enter reward code"
+        }
+      ]
+    },
+    "S11-expired": {
+      "name": "Expired code",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 10,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S11-ready",
+          "label": "Back"
+        },
+        {
+          "x": 20,
+          "y": 689,
+          "w": 350,
+          "h": 48,
+          "to": "S11-code",
+          "label": "Get a new code"
+        },
+        {
+          "x": 20,
+          "y": 751,
+          "w": 350,
+          "h": 48,
+          "to": "S11-ready",
+          "label": "Back to my card"
+        }
+      ]
+    },
+    "S07-missing": {
+      "name": "No matching member",
+      "role": "Staff",
+      "links": [
+        {
+          "x": 10,
+          "y": 18,
+          "w": 48,
+          "h": 48,
+          "to": "S07",
+          "label": "Back"
+        },
+        {
+          "x": 20,
+          "y": 450,
+          "w": 350,
+          "h": 48,
+          "to": "S07-lookup",
+          "label": "Edit reference"
+        },
+        {
+          "x": 20,
+          "y": 517,
+          "w": 350,
+          "h": 48,
+          "to": "S07",
+          "label": "Return to scanner"
+        }
+      ]
+    },
+    "S21": {
+      "name": "Guest page",
+      "role": "Business owner",
+      "links": [
+        {
+          "x": 20,
+          "y": 614,
+          "w": 350,
+          "h": 52,
+          "to": "S22",
+          "label": "Preview guest page"
+        },
+        {
+          "x": 20,
+          "y": 683,
+          "w": 350,
+          "h": 52,
+          "to": "S06",
+          "label": "Save and show QR code"
+        }
+      ]
+    },
+    "S22": {
+      "name": "Guest shortcuts",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 35,
+          "y": 356,
+          "w": 320,
+          "h": 51,
+          "to": "S10",
+          "label": "Open loyalty card"
+        },
+        {
+          "x": 19,
+          "y": 441,
+          "w": 352,
+          "h": 74,
+          "to": "S23",
+          "label": "View menu"
+        },
+        {
+          "x": 19,
+          "y": 531,
+          "w": 352,
+          "h": 74,
+          "to": "S24",
+          "label": "Guest Wi-Fi"
+        },
+        {
+          "x": 19,
+          "y": 621,
+          "w": 352,
+          "h": 74,
+          "to": "S22-review",
+          "label": "Leave a Google review"
+        }
+      ]
+    },
+    "S23": {
+      "name": "Menu",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 11,
+          "y": 16,
+          "w": 55,
+          "h": 55,
+          "to": "S22",
+          "label": "Back to guest page"
+        }
+      ]
+    },
+    "S24": {
+      "name": "Guest Wi-Fi",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 11,
+          "y": 16,
+          "w": 55,
+          "h": 55,
+          "to": "S22",
+          "label": "Back to guest page"
+        },
+        {
+          "x": 20,
+          "y": 507,
+          "w": 350,
+          "h": 48,
+          "to": "S22",
+          "label": "Back to guest page"
+        }
+      ]
+    },
+    "S22-review": {
+      "name": "Google reviews",
+      "role": "Customer",
+      "links": [
+        {
+          "x": 11,
+          "y": 16,
+          "w": 55,
+          "h": 55,
+          "to": "S22",
+          "label": "Back to guest page"
+        },
+        {
+          "x": 20,
+          "y": 427,
+          "w": 350,
+          "h": 48,
+          "to": "S22",
+          "label": "Back to guest page"
+        }
+      ]
+    }
+  }
+}
