@@ -1,5 +1,7 @@
 # NextOnUs MVP handoff
 
+[Implementation milestones and branch rules](implementation.md)
+
 **Guest page update.** See [QR and NFC setup](14-guest-page.md) for owner settings and the customer flow. The updated repositories and design include this feature. The v1.9 Word and PDF editions predate it.
 
 Review draft v1.9. This is a specification for the production product. The prototype is a separate demonstration with local data. No production service has been provisioned and no acceptance case has been marked as passed.
