@@ -16,7 +16,7 @@ D14,Confirmed,Personal cards and secure redemption,Restrict Wallet sharing. Only
 D15,Confirmed,Birthday rewards,Let owners offer an optional birthday gift that preserves stamp progress. See pages 32–33.,2,Founder,2026-12-14,Include optional birthday gifts. D14 covers redemption. Pilot defaults remain proposed in P10.
 D16,Confirmed,One guest page for QR and NFC,"Owners choose whether to show a menu, guest Wi-Fi and Google reviews alongside the loyalty card. All three are optional.",Guest page addendum,,,Customers can open the same page by scanning a code or tapping a tag.
 P01,Proposed,"Check potential confusion with [Next On Us](https://nextonus.app/), another digital loyalty service.",Founder before launch. Review EU and Italian marks and confirm control of next-on-us.com.,3,,,
-P02,Proposed,"Use EUR, three plans and the limits on page 11.",Founder before publishing prices or creating live Stripe prices.,3,,,
+P02,Confirmed,"Use EUR, three plans and the limits on page 11. Annual billing saves about 17%.",Founder before publishing prices or creating live Stripe prices.,3,Founder,2026-12-19,"Founder kept three plans at €14.99, €29.99 and €59.99 a month, €149, €299 and €599 a year, with the trial on Pro."
 P03,Proposed,"Offer two calendar months of Pro from first publication, with no payment card required.",Founder before onboarding design. Confirm pause and redemption policy.,3,,,
 P04,Proposed,Show the offer before sign-in. D14 requires an account to own a card. Keep marketing optional.,Product and privacy lead before pilot. Review the public preview and signup flow.,3,,,
 P05,Proposed,Use direct Apple and Google integrations with a browser fallback.,Engineering before promising branded passes. Verify issuance rights and test devices.,3,,,

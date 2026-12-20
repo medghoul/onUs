@@ -50,7 +50,7 @@ Record accepted, skipped, bounced and failed outcomes separately. Suppress compl
 
 # Subscription plans and limits
 
-Businesses pay for a workspace. Cards remain free to customers. The two free months are confirmed. The prices and allowances below are proposals in EUR before any applicable VAT. Confirm taxes, wallet costs, support capacity and delivery costs before publishing.
+Businesses pay for a workspace. Cards remain free to customers. The two free months are confirmed. The founder confirmed the prices and allowances below on 2026-12-19 (P02). They are in EUR before any applicable VAT. Annual billing saves about 17% on every plan. Confirm taxes, wallet costs, support capacity and delivery costs before creating live Stripe prices.
 
 | Allowance | Starter | Pro | Business |
 | --- | --- | --- | --- |
