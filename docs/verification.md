@@ -1,5 +1,13 @@
 # Verification scope
 
+## M07
+
+On 22 December 2026, API 99769d1 passed 73 tests against DynamoDB Local. Web a59a157 passed 29 tests, lint, type checking, five-language validation and the production build. See the M07 rows in [acceptance.csv](acceptance.csv). Earlier prototype notes below describe historical builds.
+
+- **AWS development.** Deployed the API in eu-central-1. Public join returned HTTP 200. The service layer ran directly against development DynamoDB with synthetic owner and member records. Five stamps earned a reward. Undo restored four stamps and linked the original and compensating ledger events. After another stamp, two concurrent redemption requests produced one winner. Its retry returned the same receipt, also visible on the member card, with zero stamps in cycle two. Reversing redemption restored five stamps in cycle one. The consumed code failed and a fresh code was issued. All 27 synthetic records were removed. The authenticated correction endpoint still needs a hosted session check.
+- **Local integration.** See onUs-api/test/integration/loyalty.test.ts and contract.test.ts for ownership, retry, expiry, replay, the 24-hour correction limit and request validation. Chromium with a simulated camera covered QR lookup, replacement, manual entry, offline blocking, redemption and reversal. Mocked hosted-mode checks covered denied camera access and missing members.
+- **Open checks.** Use an iPhone and Android phone with isolated accounts. Swap scanner roles, deny camera access and enter a fresh reward code manually. Race one code across two terminals and verify one receipt, a refresh for the loser and matching wallet progress. Verify staff removal during an open session once assignments are implemented. The current owner-only API checks business ownership on each action. Cross-business rejection alone does not verify staff revocation.
+
 ## Guest page
 
 ### M06 follow-up, 22 December 2026
