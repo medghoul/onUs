@@ -4,17 +4,19 @@ The owner publishes one link for the loyalty program. Guests open the same brand
 
 ## Set up the page
 
-1. Create a loyalty card. The guest editor opens after creation. For an existing card, open **Guest page** in the dashboard.
-2. Choose any combination of the following options. The preview uses the business name, symbol, reward and color from the card.
-3. Save, then open the customer page in another browser to check it. Turn a section off and save to remove its details. When all three are off, the link opens the original loyalty flow.
-4. Open **QR code & NFC**. Download the QR image for display or use **Copy link** and an NFC writer app to write a URL record to a tag. Test the tag with a second phone before mounting it. Use a permanent, publicly reachable HTTPS address for physical materials. A local development or private preview address is only for testing.
-5. Update the page as often as needed. Changing its contents keeps the same link, QR code and tag as long as the business and host address stay the same.
+1. Complete the first-time setup wizard and create a loyalty card. For an existing business, open **Business setup**. The first tab, **Loyalty program**, contains the card and reward rules.
+2. Open **Menu & services**, **Guest Wi-Fi**, **Google reviews** or **Social networks**. Each tab has its own visibility switch. You can edit details while a service is hidden.
+3. In **Menu & services**, choose **Built-in menu** to manage categories and items or **External link** to enter an HTTPS address. Switching to a link keeps the built-in menu. Saving the built-in option clears the external address. Categories and items are saved separately from the source and visibility.
+4. Save changes in each tab before switching tabs. Turning off a switch and saving hides that service while keeping its settings. With all four switches off, the link opens the original loyalty flow. Check the result in a signed-out browser.
+5. Open **QR code**. Download the QR image or use **Copy link** and an NFC writer app to write a URL record to a tag. Use a permanent, publicly reachable HTTPS address for physical materials. A localhost URL points to the scanning phone itself.
+6. Update the page as often as needed. Changing its contents keeps the same link, QR code and tag as long as the business and host address stay the same.
 
 | Setting | Owner supplies | Guest experience |
 | --- | --- | --- |
 | Menu or services | Up to 100 items with euro prices, optional categories and descriptions, or an HTTPS link to a menu or PDF | Browse by category and search the built-in list, or open the linked menu |
 | Guest Wi-Fi | A dedicated WPA guest network name and password | Copy the password into Wi-Fi settings or scan the connection QR with a second device |
 | Google reviews | The review link from the business’s verified Google profile or a supported Maps link | Open Google in a new tab. A Maps listing can require another tap to write a review. |
+| Social networks | Instagram, Facebook, TikTok or YouTube profile links | Open a profile from the Follow us footer |
 | Loyalty card | The existing loyalty program | Open the card or enroll using the existing flow |
 
 Menu, Wi-Fi and review shortcuts work without a NextOnUs account. Google may require sign-in to submit a review. A review is voluntary and has no effect on rewards. The interface supports English, French, German, Italian and Spanish. The business’s own text stays in the language supplied.

@@ -23,7 +23,7 @@ Review draft v1.9. This is a specification for the production product. The proto
 | [Personal cards and secure redemption](11-card-security.md) | 30–31 | Wallet restrictions, single-use codes and checks T39 to T46 |
 | [Birthday rewards](12-birthday-rewards.md) | 32–33 | Owner setup, optional member details, gift rules and tests T47 to T54 |
 | [Brand and domain](13-brand.md) | 34 | Name, logo, domain plan and prelaunch checks |
-| [Guest page](14-guest-page.md) | Addendum | Menu, Wi-Fi, Google reviews and loyalty access from a QR code or NFC tag |
+| [Guest page](14-guest-page.md) | Addendum | Menu, Wi-Fi, Google reviews, social profiles and loyalty access from a QR code or NFC tag |
 
 ## Changes in this edition
 

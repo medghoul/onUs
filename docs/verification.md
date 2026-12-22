@@ -2,6 +2,14 @@
 
 ## Guest page
 
+### M06 follow-up, 22 December 2026
+
+- The Google review URL from the local guest endpoint prompted for Google sign-in. Its Place ID resolved in Google Maps to the intended business and street address. No review was submitted.
+- In Chromium with mock data at 320, 425 and 1440 pixels, switching to an HTTPS menu and back retained the categories and visibility settings. HTTP links were rejected.
+- Physical checks remain open. On both iOS and Android, tap the programmed NFC tag and compare the destination with the printed QR. Check that the same business opens without adding a stamp. On site, join the guest network from a phone using the Wi-Fi shortcut, confirm the network name and load a page with mobile data disabled. Record device, OS and outcome only. Omit passwords and Wi-Fi QR images.
+
+### Earlier browser checks
+
 In separate Chromium sessions, an owner created a card, configured a café and saved a menu, Wi-Fi and a Google link. The decoded QR URL matched the NFC link. A guest searched and filtered the menu, copied the password, opened the loyalty flow and returned to the existing card. Decoding the Wi-Fi QR confirmed the special characters survived. The Google destination was checked without posting a review. The mobile editor accepted a linked menu, rejected an unrelated review domain and restored direct enrollment with all extras off.
 
 The guest checks covered five languages, light and dark themes and widths from 320 to 1440 pixels. Automated accessibility scans reported no violations on the tested owner, guest, menu and Wi-Fi views. Local tests do not establish physical NFC reception, a real network connection or access to a verified Google listing. No AWS resources were deployed.

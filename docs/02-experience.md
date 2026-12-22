@@ -46,12 +46,12 @@ Each screen needs an initial, loading, empty, success and recoverable error stat
 
 ## Guest page
 
-Owners can open S21 after S05 or from the dashboard. See [the setup guide](14-guest-page.md) for link sharing and network precautions.
+After creating a card, owners manage guest services in **Business setup**. See [the setup guide](14-guest-page.md) for link sharing and network precautions.
 
 | Screen | Primary interaction | Completion or exception |
 | --- | --- | --- |
-| S21  Guest settings | Configure an item list or link, guest network and Google review link. | Save enabled sections, then open S06. |
-| S22  Guest page | Open the loyalty card, menu, Wi-Fi or Google profile. | With no extras, go directly to the loyalty flow. |
+| S21  Business setup | Choose a menu source and manage Wi-Fi, Google reviews and social profiles in separate tabs. | Save visibility per tab, then open S06. |
+| S22  Guest page | Open the loyalty card, menu, Wi-Fi, Google reviews or social profiles. | With no extras, go directly to the loyalty flow. |
 | S23  Menu | Search items and filter by category. | A linked menu or PDF opens directly. |
 | S24  Guest Wi-Fi | Copy the password or show a connection code for another phone. | If disabled since opening the page, ask staff for help. |
 
