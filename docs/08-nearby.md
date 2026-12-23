@@ -6,13 +6,13 @@ Sofia has a free haircut waiting. As she approaches the barbershop, her phone ma
 
 | Screen | User action | Expected result |
 | --- | --- | --- |
-| S19  Nearby Reminders | Open Loyalty program, enable reminders, enter the branch name and coordinates, verify the map link and save. | Show the sites and a preview for each wallet. A branch label identifies the store. Keep promotional copy out of it. |
+| S19  Nearby Reminders | Open Loyalty program, enable reminders, enter the branch name and coordinates, verify the map link and save. | Show the sites and a preview for each wallet. A branch label identifies the store. Keep offers and promotional copy out of it. The app adds one fixed, translated invitation. |
 | S20  Card preference | A member opens My wallet and opts in for that business. Explain device permissions and how to switch off. | Default to off. Save the choice separately from marketing. Customers can withdraw even when the owner has paused reminders. |
 | Return visit | A member approaches a participating shop with a saved native pass and suitable phone settings. | The wallet decides whether to surface the card. Opening it shows progress and the reward. All counter actions still require staff confirmation. |
 
 ## What a customer may see
 
-**Apple Wallet** can suggest the pass on the Lock Screen. Use the branch as a location cue, such as “Sharp Cuts · Porta Romana”. Apple decides when the pass is relevant.
+**Apple Wallet** can suggest the pass on the Lock Screen. Use the branch as a location cue, followed by a short invitation in the member’s language, such as “Sharp Cuts · Porta Romana: You’re near us, come and see us!”. Apple decides when the pass is relevant.
 
 **Google Wallet** can remind someone they saved a nearby card. Notifications and precise, always-on location access for Google Wallet are required. Google controls the wording, distance and time in the area.
 
@@ -30,7 +30,7 @@ The store provides its location once. Only the phone needs to know where the cus
 | --- | --- | --- |
 | Owner settings | GET /v1/businesses returns nearby settings. PATCH /v1/businesses/{code}/nearby writes enabled, sites and version after checking ownership. | Reject invalid or duplicate points. Require 1–10 sites when enabled. Reject stale versions with 409. |
 | Member choice | GET /v1/me/cards returns the member’s choices. PATCH /v1/me/cards/{code}/nearby saves optedIn, version and settingsVersion. The code identifies the business. | Check membership. Reject stale opt-ins and allow withdrawal when paused. A different business or account keeps its own preference. |
-| Apple pass | Populate locations with latitude, longitude and relevantText. Use the store and branch name. Re-sign and refresh the pass after changes. | Omit locations on the replacement pass when ineligible. Protect the pass identifier and balance. |
+| Apple pass | Populate locations with latitude, longitude and relevantText. Use the store and branch name from the API; the web app appends the translated invitation when it builds the pass. Re-sign and refresh the pass after changes. | Omit locations on the replacement pass when ineligible. Protect the pass identifier and balance. |
 | Google pass | Set merchantLocations on the member’s loyalty object only. Keep the shared class free of nearby points. | Clear the object’s list on withdrawal. Verify no class locations remain. Never use the deprecated locations field. |
 
 ## Issuance and refresh
