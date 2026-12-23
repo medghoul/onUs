@@ -1,5 +1,14 @@
 # Verification scope
 
+## M08
+
+On 23 December 2026, API 80d0390 passed 76 tests against DynamoDB Local, lint, type checking and OpenAPI validation. Web d63b489 passed 39 tests, lint, type checking, five-language validation and the production build. See the M08 rows in [acceptance.csv](acceptance.csv).
+
+- **Local integration.** Two owners and two members used the production web build and a separate local table. Checks covered location validation, ownership, public join responses, opt-in for one business, pause, withdrawal, resume and stale edits (T31 to T34).
+- **Refresh and recovery.** The real queue code and database ran with a simulated Google provider. Removing a site updated the pass. After a failed refresh and an opt-out, the retry sent no locations and the current balance. QR lookup and redemption worked during the outage (T38).
+- **Browser.** Headless Chrome covered the owner dialog and member wallet in five languages, light and dark, at 320, 390 and 1280 px. No overflow, page error, external request or geolocation call occurred. This build had no Google Maps key, so it used the coordinate fields. The map was checked separately on the development server.
+- **Open checks.** T09, T10, T35, T36, T40 and T41 need an iPhone and Android phone, live providers and a public HTTPS origin. T34 and T38 need a repeat with live providers. Enlarged text was not checked.
+
 ## M07
 
 On 22 December 2026, API 99769d1 passed 73 tests against DynamoDB Local. Web a59a157 passed 29 tests, lint, type checking, five-language validation and the production build. See the M07 rows in [acceptance.csv](acceptance.csv). Earlier prototype notes below describe historical builds.

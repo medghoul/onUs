@@ -83,6 +83,6 @@ The [MUI Store listing](https://mui.com/store/items/minimal-dashboard/) includes
 
 ## Nearby Reminders
 
-In the Next.js console, select **Loyalty program → Nearby Reminders**. S19 starts off. Use the site label for branch identification. An explicit link lets an owner check the map using the store coordinates. Show a preview badge on the illustrative Apple and Google cards. Explain that neither a browser nor a saved setting confirms native delivery.
+In the Next.js console, select **Loyalty program → Nearby Reminders**. S19 starts off. The map starts with a pin at the saved business address. Owners search, click the map or drag the pin. Coordinates stay available under **Enter coordinates** and open when the map cannot load. Use the site label for branch identification. The lock screen preview shows the Apple reminder text. Google writes its own message, so the Google preview says so. Explain that neither a browser nor a saved setting confirms native delivery.
 
 S20 belongs to the individual card in **My wallet**. Keep the member choice separate from campaign permissions and show a way to turn it off even if the shop pauses the feature. Use localized names for settings and controls, a visible label for each coordinate, and text alongside every status. The [nearby specification](08-nearby.md) covers the provider limits, data fields and release checks.

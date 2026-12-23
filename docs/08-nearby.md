@@ -6,7 +6,7 @@ Sofia has a free haircut waiting. As she approaches the barbershop, her phone ma
 
 | Screen | User action | Expected result |
 | --- | --- | --- |
-| S19  Nearby Reminders | Open Loyalty program, enable reminders, enter the branch name and coordinates, verify the map link and save. | Show the sites and a preview for each wallet. A branch label identifies the store. Keep offers and promotional copy out of it. The app adds one fixed, translated invitation. |
+| S19  Nearby Reminders | Open Loyalty program, enable reminders, enter the branch name, check the pin on the map and save. | Show the sites and a preview for each wallet. A branch label identifies the store. Keep offers and promotional copy out of it. The app adds one fixed, translated invitation. |
 | S20  Card preference | A member opens My wallet and opts in for that business. Explain device permissions and how to switch off. | Default to off. Save the choice separately from marketing. Customers can withdraw even when the owner has paused reminders. |
 | Return visit | A member approaches a participating shop with a saved native pass and suitable phone settings. | The wallet decides whether to surface the card. Opening it shows progress and the reward. All counter actions still require staff confirmation. |
 
