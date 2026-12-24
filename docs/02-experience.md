@@ -83,7 +83,7 @@ If a customer changes phones, they sign in with the same Apple or Google account
 
 ## Define the offer
 
-The owner chooses a business template or starts blank. Require the program name, qualifying purchase, reward description, number of paid visits, eligible locations, default language, support contact and terms. Accept 1 to 9 paid visits for the pilot. Preview the resulting reward visit number before saving.
+The owner chooses a business template or starts blank. Require the program name, reward description, number of paid visits, default language and support contact. The first setup does not ask for the qualifying purchase or reward conditions. The owner can add either one later on the loyalty card. Both stay optional and customers only see what is filled in. Cards have no location list until one shared Shops list exists. Until then, only Nearby Reminders locations count toward the plan limit. Accept 1 to 9 paid visits for the pilot. Preview the resulting reward visit number before saving.
 
 | Template | Qualifying event | Reward shown on the card |
 | --- | --- | --- |

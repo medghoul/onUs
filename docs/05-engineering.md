@@ -57,7 +57,7 @@ Version the HTTP API under /v1. B means /businesses/{businessId}. Scope response
 | Team | POST B/cards/{id}/stamps or POST B/cards/{id}/redemptions | Require version and request key. A claim code is mandatory for redemption. |
 | Owner | POST B/events/{id}/reverse and POST B/invitations | Validate latest event and reason, or validate available seats and locations. |
 | Owner | POST B/campaigns/{id}/send and GET B/reports | Freeze content, reserve quota and queue work. Return job or scoped report. |
-| Billing | POST B/billing/checkout and POST /hooks/stripe | Validate plan and price mapping. Verify raw callback signature before processing. |
+| Billing | POST B/checkout, B/portal, B/subscription, B/subscription/change and POST /stripe/events | Validate plan and price mapping. Verify raw callback signature before processing. |
 | Admin | POST /admin/businesses/{id}/suspend | Require privileged identity, case and reason. Return audit ID and new state. |
 
 ## Failure responses
@@ -76,7 +76,7 @@ Check active membership, site, plan and program rules in the transaction. Condit
 | --- | --- | --- |
 | Counter timeout | Keep the request key. Show pending confirmation. | Retry with identical data and load the saved receipt. |
 | Wallet provider unavailable | Show the committed result in the web card. | Back off, queue failures for review and replay the latest version only. |
-| Duplicate webhook | Verify the signature and record the Stripe event ID once. | Reconcile subscription state against Stripe. Do not rely on arrival order. |
+| Duplicate webhook | Verify the signature, then read the current subscription from Stripe. Repeating this read is harmless, so event IDs are not stored. | Reconcile subscription state against Stripe. Do not rely on arrival order. |
 | Email status unknown | Hold the recipient record for review. | Check provider events before resending. Suppress further sends after withdrawal. |
 | Database incident | Stop writes when consistency is uncertain. | Restore to a new table, reapply privacy removals and verify balances before cutover. |
 

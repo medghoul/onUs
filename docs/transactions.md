@@ -132,6 +132,14 @@ All local times below use Europe/Rome. Compute the end from the original publica
 
 ## Stripe reconciliation
 
+Implemented in M09: a signed event only names a customer. The API then reads that customer's subscription from Stripe and saves it under a version check, so repeated, late or unordered events cannot restore old state. Returning from checkout triggers the same read. Prices are found by lookup key (`pro_month`), which is the same in the sandbox and in the live account. Starting a checkout expires the customer's other open pages, and an open subscription blocks a second one.
+
+A paid shop changes plan on a Stripe page opened for that one change, after the API checks the limits. The API creates the portal settings for this page once per set of prices. The default portal settings keep plan changes off, because Stripe cannot check Nearby usage. A bigger plan starts once its payment succeeds. A smaller plan, or monthly instead of yearly, becomes a subscription schedule for the period end. The API reads the start date from that schedule and releases the schedule when the owner keeps the current plan. A sandbox test clock confirmed renewal failure, first charge failure, a declined upgrade and a downgrade taking effect on 2026-12-23.
+
+The restricted key needs write access to Customers, Checkout Sessions, Customer portal and Subscriptions (which covers schedules), and read access to Prices and Invoices. Confirm this list with a restricted key before production.
+
+Stripe needs 48 hours before a delayed first charge. A shop that pays in its last 50 hours of trial is first charged 50 hours after opening the payment page.
+
 Keep a unique Stripe customer mapping per business and an allowlist of price IDs by plan, currency, interval and environment. Simultaneous checkout tabs must resolve to one pending purchase. Before charging, display the actual price, applicable tax, renewal terms and trial end. Do not extend the trial if the customer authorizes near expiry. If Checkout cannot represent the exact deadline, use a supported setup flow for later billing with explicit consent.
 
 During the free period use the recorded trial entitlement. A zero-value trial invoice or completed browser redirect cannot prove paid conversion. Verify event signatures against raw payloads, persist unique event IDs and reconcile the subscription, invoice period, expected customer and price using provider state. Acknowledge persisted events promptly and reconcile unresolved events in a background job. Never charge again solely because a webhook was delayed.

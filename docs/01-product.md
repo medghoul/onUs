@@ -45,7 +45,7 @@ Use these IDs to track work and tests. Record a date, owner and reason for every
 | D07 | Next.js and TypeScript | Build the web experience in Next.js with TypeScript. It must work at a counter on a phone. |
 | D08 | Serverless AWS and DynamoDB | Use managed AWS services for the backend. Store loyalty and business records in DynamoDB. |
 | D09 | Custom owner messages | Owners can write to eligible customers of their business. The delivery channel still needs approval. |
-| P02 | EUR prices, three plans | Starter, Pro and Business at €14.99, €29.99 and €59.99 a month, or €149, €299 and €599 a year (about 17% off). The trial runs on Pro. Confirmed by the founder on 2026-12-19. |
+| P02 | EUR prices, three plans | Starter, Pro and Business at €14.99, €29.99 and €59.99 a month, or €149, €299 and €599 a year (about 17% off). The trial runs on the plan chosen at publication (P03). Confirmed by the founder on 2026-12-19. |
 | D10 | Apple and Google only | Use Apple or Google for sign-up and sign-in. NextOnUs never asks users to create, enter or reset a password. |
 | D11 | NextOnUs | Use NextOnUs in product copy. The preferred domain is next-on-us.com. See page 34. |
 | D12 | Interface colors | Use the [Minimals](https://minimals.cc/) orange preset. Pair amber #FDA92D with slate #1C252E and charcoal #141A21 in the dashboard and wallet. |
@@ -64,13 +64,13 @@ These defaults guide design and engineering until the named reviewers approve th
 | ID | Proposed default | Owner and decision point |
 | --- | --- | --- |
 | P01 | Check potential confusion with [Next On Us](https://nextonus.app/), another digital loyalty service. | Founder before launch. Review EU and Italian marks and confirm control of next-on-us.com. |
-| P03 | Offer two calendar months of Pro from first publication, with no payment card required. | Founder before onboarding design. Confirm pause and redemption policy. |
+| P03 | Require a plan choice before first publication, then offer two calendar months of that plan with no payment card. | Confirmed by the founder on 2026-12-23. |
 | P04 | Show the offer before sign-in. D14 requires an account to own a card. Keep marketing optional. | Product and privacy lead before pilot. Review the public preview and signup flow. |
 | P05 | Use direct Apple and Google integrations with a browser fallback. | Engineering before promising branded passes. Verify issuance rights and test devices. |
 | P06 | Send custom email and one optional inactivity reminder. | Product before enabling campaigns. Approve quotas and country rules. |
 | P07 | Use Frankfurt, DynamoDB On-Demand and AWS CDK. | Engineering before provisioning. Verify regional support, cost and transfer routes. |
 | P08 | Approve the Italian invoicing process, reward templates and retention periods. | Finance and privacy leads before live sales or merchant enrollment. |
-| P09 | Offer Nearby Reminders on Pro and Business, including the Pro trial. | Founder before launch. Plan eligibility is still open. Keep billing code deferred. |
+| P09 | Offer Nearby Reminders on Pro and Business, including their trials. | Confirmed by the founder on 2026-12-23. |
 | P10 | One birthday gift per business and member each year. Require a prior paid visit. Allow seven days to redeem. | Product and privacy leads before pilot. Review eligibility, duration, plan access and notices. |
 
 ## Defer until after the pilot

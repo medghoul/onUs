@@ -74,11 +74,13 @@ Count pending invitations against seats and active sites against the location ca
 
 ## Trial allowances and plan changes
 
-Offer Pro during the trial with one verified sender, 200 marketing emails per month and test sends only until verification. Use normal Pro location and seat limits. If an owner chooses Starter, show which sites, staff and programs need archiving before the change. Preserve balances. Keep at least one place to honor each outstanding reward.
+Run the trial on the plan chosen at publication (P03). Pro and Business trials include one verified sender, 200 marketing emails per month and test sends only until verification. Use the chosen plan’s normal location and seat limits. If an owner chooses Starter, show which sites, staff and programs need archiving before the change. Preserve balances. Keep at least one place to honor each outstanding reward.
 
 # Trial and subscription lifecycle
 
-Start the two-month clock on first publication. Let the owner draft a program without entering payment details. Save the original time zone and precise end instant once for the business. Adding a location or republishing cannot restart the trial.
+Require a plan choice at first publication, then start the two-month clock. Let the owner draft a program without entering payment details. Save the original time zone and precise end instant once for the business. Adding a location or republishing cannot restart the trial.
+
+Show the trial end notice on Overview and Billing from 14 days before the deadline, matching the first reminder email.
 
 ## Two calendar months
 
@@ -90,9 +92,9 @@ Add two months to the local start time and clamp to the last valid day of the ta
 | Plan chosen early | Collect explicit authorization in Stripe. Show total, tax, interval and first charge date. Preserve remaining free time. |
 | Trial ends without a plan | No charge. Pause joins, new stamps, new gifts and campaigns. Keep card viewing, earned reward redemption, export and billing available. |
 | Payment confirmed | Enable the chosen limits after a verified billing event. A late subscriber resumes existing cards without a new trial. |
-| Payment failure | Show recovery and authentication steps. Allow seven days for a failed renewal, then restrict access. An unpaid first invoice grants no paid access. |
-| Downgrade or cancellation | Schedule at period end. Check lower limits before downgrade. After cancellation apply the same restricted access as expiry. |
-| Upgrade or suspension | Preview prorated cost and apply higher limits after payment. A security suspension overrides normal access and triggers support review. |
+| Payment failure | Show recovery and authentication steps. Allow seven days for a failed renewal or a failed first charge after the trial, counted from its invoice, then restrict access. Retries and later invoices do not extend the seven days. A checkout started after the trial grants no access until it is paid. |
+| Downgrade or cancellation | Schedule at period end. A change from yearly to monthly on the same plan also waits. Check lower limits before downgrade and keep new Nearby settings within the scheduled plan. Let the owner drop a scheduled change. After cancellation apply the same restricted access as expiry. |
+| Upgrade or suspension | Preview prorated cost on the Stripe page and apply higher limits after payment. A declined payment keeps the current plan. During the trial an upgrade applies at once and the first charge stays on the trial end date. A security suspension overrides normal access and triggers support review. |
 
 ## Protect the merchant
 
