@@ -94,6 +94,7 @@ Add two months to the local start time and clamp to the last valid day of the ta
 | Payment confirmed | Enable the chosen limits after a verified billing event. A late subscriber resumes existing cards without a new trial. |
 | Payment failure | Show recovery and authentication steps. Allow seven days for a failed renewal or a failed first charge after the trial, counted from its invoice, then restrict access. Retries and later invoices do not extend the seven days. A checkout started after the trial grants no access until it is paid. |
 | Downgrade or cancellation | Schedule at period end. A change from yearly to monthly on the same plan also waits. Check lower limits before downgrade and keep new Nearby settings within the scheduled plan. Let the owner drop a scheduled change. After cancellation apply the same restricted access as expiry. |
+| Refund or dispute | A refund alone changes nothing. A dispute alerts the NextOnUs team and the shop stays open until someone decides. To end access, cancel the subscription in Stripe. |
 | Upgrade or suspension | Preview prorated cost on the Stripe page and apply higher limits after payment. A declined payment keeps the current plan. During the trial an upgrade applies at once and the first charge stays on the trial end date. A security suspension overrides normal access and triggers support review. |
 
 ## Protect the merchant

@@ -82,6 +82,6 @@ Check active membership, site, plan and program rules in the transaction. Condit
 
 ## Subscription authority
 
-Before a payment agreement exists, use the stored trial deadline. After authorization, preserve that deadline and record the Stripe subscription reference. Process signed events for checkout, invoices, changes and cancellations. Persist incoming events before acknowledging them. Reconcile outstanding state daily and after ambiguous errors. Expiry checks run on each protected operation, independent of reminder delivery.
+Before a payment agreement exists, use the stored trial deadline. After authorization, preserve that deadline and record the Stripe subscription reference. Process signed events for checkout, invoices, changes and cancellations. An event only triggers a fresh read from Stripe, so events are not stored. A nightly job reads every subscription again and repairs any shop whose event was lost. Expiry checks run on each protected operation, independent of reminder delivery.
 
 Store no secret, raw QR token, email or card number in application logs. Trace failures through a request ID. Use least privilege for each worker and encrypt provider credentials separately from customer records.

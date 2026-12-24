@@ -1,5 +1,18 @@
 # Verification scope
 
+## M09
+
+On 24 December 2026 all 105 API tests passed against DynamoDB Local, and the development stack packaged with the nightly check and its alarms. Tests cover lost events, a check where one shop fails, disputes and refunds with a simulated Stripe. After the deploy that day, two manual runs of the nightly job on AWS each checked one shop, with no changes and no failures. The schedule is enabled. A sandbox dispute then reached the API, was logged and set off the alarm, which published to the alert topic in under two minutes. The first scheduled run is still to be confirmed.
+
+| Check | Result | Scope |
+| --- | --- | --- |
+| Checkout, plan change, scheduled downgrade, keep plan | Passed live | Stripe sandbox with the deployed development API, 23 and 24 December. |
+| Failed renewal, failed first charge, declined upgrade | Passed | Stripe test clocks and API tests. Not tried in the deployed app. |
+| T17 repeated, late and unsigned events | Passed | API tests. |
+| T18 limits | Partly passed | Nearby and locations. Staff seats are not built. |
+| T14 reminder emails | Open | Planned with M10. |
+| T22 tax, e-invoices and credit notes | Open | Waiting for the accountant. |
+
 ## M08
 
 On 23 December 2026, API 80d0390 passed 76 tests against DynamoDB Local, lint, type checking and OpenAPI validation. Web d63b489 passed 39 tests, lint, type checking, five-language validation and the production build. See the M08 rows in [acceptance.csv](acceptance.csv).
