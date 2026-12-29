@@ -1,8 +1,59 @@
 # Verification scope
 
+## M10
+
+### Birthday gifts
+
+On 24 December 2026 all 119 API tests passed against DynamoDB Local, and all 46 web tests passed with the production build. The work is on `milestone/10-consent-campaigns`, not committed or deployed. See T47 to T54 in [acceptance.csv](acceptance.csv).
+
+- **API.** Tests cover the calendar, leap years, New Year and the clock change, two jobs at once, a changed date, two confirmations at once, gift and stamp reward codes used for each other, undo until the deadline, plan limits and one failing member.
+- **Browser.** Headless Chrome ran against a separate local table. A member claimed a gift, the counter redeemed it with three stamps kept, and an undo gave it back. Saving, changing and deleting a date, 29 February, the owner screen and the block on Starter were checked. Layout was checked in light and dark at 320, 390 and 1280 px, and in five languages.
+- **Join page.** A customer joined with a birthday, without one, and at a shop with no gift, where the question is hidden. A day without a month was stopped.
+- **Customer or owner.** With simulated API answers, a signed-in customer with a card who opened `/sign-in` or a dashboard address landed on **My wallet**. A new owner, and one who had started, still reached business setup.
+- **Open.** The hourly job runs on AWS without failures, but no birthday has come up there yet. No phone camera scanned a gift code. The birthday email is covered under automatic emails.
+
+### Customer email and consent
+
+On 25 December 2026 all API tests passed against DynamoDB Local, and all 52 web tests passed with the production build. Not committed or deployed.
+
+- **API.** Tests cover confirmation, a second click, two clicks at once, expired and replaced links, a change of address, withdrawal, the proof records, sending limits, Starter, a closed business, a failed send, and that owners and passes never receive the address.
+- **Browser.** Headless Chrome ran the whole flow against a separate local table: request, resend limit, confirmation while signed out and by keyboard, stop, and an old link after stopping. Opening the link alone sent nothing, and the token was in no request address. Layout was checked at 320, 390 and 1280 px in five languages, mixing light and dark.
+- **Open.** No real email was sent. That needs a verified SES domain, `EMAIL_FROM` and a deploy. Check the sender name, spam placement and the button in Gmail, Apple Mail and Outlook. A lawyer should review the consent words, the notice and how long proof is kept.
+
+### Sign-in address for offers
+
+On 29 December 2026 all 177 API tests passed against DynamoDB Local, and all 58 web tests passed with the production build. Not committed, and this change is not deployed.
+
+- **API.** Tests cover consent at once for a verified address, the proof with its source, no consent from saving alone, an unverified, changed or blocked address, another address by link, and a refused email that puts the earlier choice back.
+- **Browser.** Headless Chrome ran against a separate local table with a simulated provider address: filled in, unticked box, capitals, saving by keyboard without an email, another address by link, stop, and an account without a saved address. Layout was checked at 320, 390 and 1280 px in five languages, mixing light and dark. The earlier email checks passed again.
+- **AWS.** The Google provider maps `email` and `email_verified` in the development pool. The domain is verified in Amazon SES, which is still in its sandbox. It refused two confirmation emails to addresses that are not verified there.
+- **Open.** No real sign-in has saved an address yet. Apple is not set up in the development pool. A lawyer should confirm the consent without a link.
+
+### Trial reminders
+
+On 25 December 2026 all 142 API tests passed against DynamoDB Local. Tests cover the three steps, repeated and simultaneous runs, a missed day, a paying or closed shop, a missing address, a failed email, the end date in another time zone and shops from before the reminders. Not committed or deployed. No real email was sent.
+
+### Campaigns
+
+On 25 December 2026 all 161 API tests passed against DynamoDB Local, and the development stack packaged. On 26 December they passed again, with all 58 web tests and the production build. Not committed or deployed.
+
+- **API.** Tests cover simultaneous jobs, withdrawal before and during sending, the unsubscribe link, one email a week, sending hours and the clock change, cancellation, monthly and trial limits, a changed plan, a closed business, refused, uncertain and postponed emails, a job that runs out of time, bounces, complaints, test emails and unsafe content.
+- **Browser.** Headless Chrome ran against a separate local table with the real sending job: write, reload a draft, test, check, send with a lost answer and one retry, results, schedule, cancel, unsubscribe signed out and by keyboard, and one-click unsubscribe. Starter, a missing support email, an older API and a failed load were checked. Layout was checked with very long texts at 320, 390 and 1280 px in five languages, mixing light and dark.
+- **Open.** No real email was sent. Bounces and complaints were simulated and need a check with the Amazon SES mailbox simulator after the deploy.
+
+On 29 December 2026 the first campaign on AWS stopped with the reason "closed" and sent nothing. The shop was older than the owner record that the job needs. Scheduling a campaign or turning on an automatic email now creates that record. A new test covers it, and all 178 API tests, 58 web tests and 47 browser checks passed. The review also explains when no subscriber has a reward ready, checked in five languages. This fix is not deployed yet.
+
+### Automatic emails
+
+On 27 December 2026 all 174 API tests passed against DynamoDB Local, all 58 web tests and the production build passed, and the development stack packaged. Not committed or deployed.
+
+- **API.** Tests cover 30 full days, one email per absence, a return, an undone visit, a visit at the last moment, 60 days, one greeting per gift, a deleted date, a used gift, a paused offer, the weekly limit shared with campaigns, the monthly limit, Starter, closure, an ended trial, failed and uncertain emails and a bounce.
+- **Browser.** Headless Chrome turned both on, also by keyboard and after a conflict or a failed save. The jobs then ran with the clock moved forward: one greeting, a reminder in each customer's language, no repeats, and a working unsubscribe link. Layout was checked at 320, 390 and 1280 px in five languages, mixing light and dark. The campaign checks were repeated, because both now share the sending code.
+- **Open.** No real email was sent, and the hourly job has not run on AWS.
+
 ## M09
 
-On 24 December 2026 all 105 API tests passed against DynamoDB Local, and the development stack packaged with the nightly check and its alarms. Tests cover lost events, a check where one shop fails, disputes and refunds with a simulated Stripe. After the deploy that day, two manual runs of the nightly job on AWS each checked one shop, with no changes and no failures. The schedule is enabled. A sandbox dispute then reached the API, was logged and set off the alarm, which published to the alert topic in under two minutes. The first scheduled run is still to be confirmed.
+On 24 December 2026 all 105 API tests passed against DynamoDB Local, and the development stack packaged with the nightly check and its alarms. Tests cover lost events, a check where one shop fails, disputes and refunds with a simulated Stripe. After the deploy that day, two manual runs of the nightly job on AWS each checked one shop, with no changes and no failures. The schedule is enabled. A sandbox dispute then reached the API, was logged and set off the alarm, which published to the alert topic in under two minutes. The first scheduled run, on 25 December at 03:00 UTC, checked one shop with no changes and no failures.
 
 | Check | Result | Scope |
 | --- | --- | --- |
@@ -10,7 +61,7 @@ On 24 December 2026 all 105 API tests passed against DynamoDB Local, and the dev
 | Failed renewal, failed first charge, declined upgrade | Passed | Stripe test clocks and API tests. Not tried in the deployed app. |
 | T17 repeated, late and unsigned events | Passed | API tests. |
 | T18 limits | Partly passed | Nearby and locations. Staff seats are not built. |
-| T14 reminder emails | Open | Planned with M10. |
+| T14 reminder emails | Passed locally | Built in M10. No real email sent yet. |
 | T22 tax, e-invoices and credit notes | Open | Waiting for the accountant. |
 
 ## M08
@@ -62,7 +113,7 @@ The brand review shows the same symbol on white and charcoal at 16, 24 and 32 px
 
 ## Birthday rewards in v1.8
 
-The specification and sample card show the planned behavior. The sample uses a fictional café and a fixed balance. It never saves a date, sends email or grants a real reward. T47 to T54 remain unexecuted. Verify with synthetic dates in a test environment, two branches, two unrelated businesses and a customer who has both reward types ready.
+The specification and sample card show the planned behavior. The sample uses a fictional café and a fixed balance. It never saves a date, sends email or grants a real reward. T47 to T54 were first run in M10, above. Verify with synthetic dates in a test environment, two branches, two unrelated businesses and a customer who has both reward types ready.
 
 ## Personal card security in v1.7
 

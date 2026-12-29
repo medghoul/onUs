@@ -42,14 +42,33 @@ Keep the personal card QR visible for normal visits. When a reward is ready, sho
 
 On the counter, keep **Enter reward code** separate from **Enter reference**. A permanent reference can locate a card. Enable redemption only after the temporary code is verified. For a failed check, show a clear retry or recovery action without exposing another member’s details. Support screen readers, large type and all five languages. See the [security requirements](11-card-security.md).
 
+## Customers and owners share one sign-in
+
+A person can be a customer, an owner or both. Someone with a loyalty card and no business opens **My wallet** from any dashboard address. A small link under the cards starts business setup. A person with no card and no business goes to business setup.
+
 ## Birthday gift on a personal card
 
-- **S05 · Owner.** Start disabled. Let the owner choose one program for the business, name the gift and set participating locations and terms. Preview the card and optional greeting in Italian, English, French, German and Spanish. Confirm before enabling.
-- **S13 · Preferences.** Use optional day and month controls with a clear skip action. Let the member edit or remove this information for the selected business. Explain the eligibility date before saving. Keep the promotional email choice separate.
+- **S05 · Owner.** Start disabled. Open it from the menu, next to Nearby Reminders. Let the owner name the gift and add conditions if needed, and preview what the customer sees. On Starter, explain that Pro and Business include it.
+- **S13 · Preferences.** Use optional day and month controls with a clear skip action. Let the member edit or remove this information for the selected business. Explain the eligibility date before saving. Keep the promotional email choice separate. Offer the same choice on the join page while the business has a gift.
 - **S11 · My card.** Show the gift name, conditions and last local day to claim. Keep the stamp count visible. If both rewards are available, let the member choose one before generating a claim code. Show redeemed and expired states in text.
 - **S07 · Counter.** Show the selected reward, terms and resulting stamp count. Use **Redeem birthday gift** for the annual gift. Show the unchanged stamp balance on the receipt. Staff never need to see the member’s birthday.
 
 See [D15 and the proposed rules](12-birthday-rewards.md). Customer copy must distinguish the gift’s expiry date from the short lifetime of a single-use code.
+
+## Offers by email on a personal card
+
+- **S13 · Preferences.** Show **Offers by email** under each card in **My wallet**, separate from the birthday and nearby choices. Fill in the address from Google or Apple and start with an empty box. If the provider verified it, say that no confirmation is needed and save at once with **Get offers**. For any other address, use **Send the link**. After sending, show where the link went and offer to send it again, change the address or delete it. Once confirmed, show the address and **Stop emails**. Hide the section on Starter, unless an address is already saved.
+- **Confirmation page.** `/confirm-email` asks for one press before anything is saved. It uses the language of the email, unless the device already has one. Explain an expired link and how to get a new one.
+- Join stays short. The email question appears on the card after joining, not in the join form.
+
+## Email campaigns
+
+- **S14 · Owner.** Open **Email campaigns** from the menu at `/dashboard/campaigns`. Show the month's allowance, when it starts again and the latest campaigns with their status. On Starter, lead to Billing. Without a support email, lead to Settings, because customers reply to that address.
+- **Write.** Choose who gets it, write one or more languages, add a link if needed and pick a time at the business. Show the email next to the form as the owner types. Keep the draft until the tab closes. Name the languages that have only a subject or only a text.
+- **Check.** Before sending, show how many customers get it, who does not and why, the start, the languages and the emails left that month. Block the button with a reason when nobody would get it, also when no subscriber has a reward ready, or an allowance is used up. Say that the text cannot change afterwards.
+- **Results.** Show totals and reasons, never who got the email. Canceling asks once more and explains that sent emails cannot be called back.
+- **Automatic emails.** Below the campaigns, show a switch for the birthday greeting and one for the reminder after 30 days, each with its rule, an example in five languages and this month's number. Save at once and move the switch back if saving fails. Without a birthday gift, lead to that screen.
+- **Unsubscribe page.** `/unsubscribe` works like the confirmation page: one press, no sign-in, in the language of the email. Name the shop and say that the card and stamps stay.
 
 ## Baseline styles
 

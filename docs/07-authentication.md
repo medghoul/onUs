@@ -8,6 +8,14 @@ P04 proposes a public preview. D14 requires a signed-in owner to save or recover
 
 Map the validated Cognito issuer and subject to an internal user ID. Never merge accounts by email. For the pilot, return through the original provider and use its recovery process if locked out. Treat a different provider as a separate account. An Apple relay address is valid. For an invitation mismatch, hold access for owner confirmation of the intended person.
 
+## Email address
+
+Save the address that Google or Apple shares, and update it at each sign-in. Use it to fill in the offers form. It is not a consent, and it never identifies or merges an account.
+
+In Cognito, map `email` to `email` and `email_verified` to `email_verified` for Google and for Apple. Unmapped addresses arrive as unverified or not at all. The mapping takes effect at the next sign-in. Existing sessions keep working.
+
+Apple may share a relay address. Register the sending domain with Apple before writing to it, or Apple drops the emails.
+
 ## Engineering controls
 
 Allow only the two social providers in Cognito. Disable local registration and password flows. Use authorization code flow with PKCE. Check state, nonce, token signature, issuer, audience and expiry. Restore only approved return paths. End the application session on logout.

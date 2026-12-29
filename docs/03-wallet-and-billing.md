@@ -32,7 +32,7 @@ Owners can send promotions by email under the proposed policy. Marketing is opti
 | --- | --- | --- |
 | Service update | The affected cardholder after a stamp, correction or redemption | Refresh the card. Keep advertisements out of service messages. |
 | Custom campaign | All opted-in members, a selected subset or a program segment | Owner previews each language, sends a test to self and confirms now or later. |
-| Inactivity reminder | Opted-in customers with a previous paid visit and 30 full days since their last visit | Off by default. Send once per inactive period. A return resets the rule. See page 29 for R03. |
+| Inactivity reminder | Opted-in customers with a previous paid visit and 30 full days since their last visit | Off by default. Send once per inactive period, up to 60 days after the visit. A return resets the rule. See page 29 for R03. |
 | Birthday greeting | Eligible members who separately opted into marketing for this business | Optional, once per gift. Apply campaign limits. A skipped email leaves the gift available. |
 | Trial reminder | Business owner 14, 7 and 3 days before trial end | Show the end date, action and billing status. Avoid conflicting reminders after a plan is chosen. |
 
@@ -66,6 +66,7 @@ Businesses pay for a workspace. Cards remain free to customers. The two free mon
 | Marketing emails per month | 0 | 2,000 | 10,000 |
 | Inactivity reminder | No | Optional | Optional |
 | Nearby Reminders (P09) | Excluded | Included | Included |
+| Birthday gifts (P10) | Excluded | Included | Included |
 | Reporting and support | Standard | Filters and CSV | Filters, CSV and priority support |
 
 ## Counting usage

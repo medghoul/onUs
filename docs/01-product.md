@@ -28,7 +28,7 @@ A restaurant can offer a free lunch. Optional birthday gifts leave stamp progres
 
 ## Current state
 
-Use sample data only. The onUs demo supports QR enrollment, manual card lookup, stamps, redemption and reminder settings. Scanning, native passes, nearby alerts, single-use codes, birthday gifts and billing remain planned.
+Use sample data only. The onUs demo supports QR enrollment, manual card lookup, stamps, redemption and reminder settings. Scanning, native passes, nearby alerts, single-use codes, birthday gifts and billing were planned at that stage.
 
 # Confirmed decisions
 
@@ -71,7 +71,7 @@ These defaults guide design and engineering until the named reviewers approve th
 | P07 | Use Frankfurt, DynamoDB On-Demand and AWS CDK. | Engineering before provisioning. Verify regional support, cost and transfer routes. |
 | P08 | Approve the Italian invoicing process, reward templates and retention periods. | Finance and privacy leads before live sales or merchant enrollment. |
 | P09 | Offer Nearby Reminders on Pro and Business, including their trials. | Confirmed by the founder on 2026-12-23. |
-| P10 | One birthday gift per business and member each year. Require a prior paid visit. Allow seven days to redeem. | Product and privacy leads before pilot. Review eligibility, duration, plan access and notices. |
+| P10 | One birthday gift per business and member each year. Require a prior paid visit. Allow seven days to redeem. | Confirmed on 24 December 2026, on Pro and Business. |
 
 ## Defer until after the pilot
 

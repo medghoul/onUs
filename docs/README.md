@@ -35,9 +35,9 @@ Open preview.html in the design package and choose S04. Switch between Desktop a
 
 ## Birthday rewards in v1.8
 
-D15 adds optional birthday gifts to the MVP specification. The owner chooses the offer and the customer chooses whether to share a day and month with that business. A gift uses the D14 claim code and leaves the stamp cycle intact. Marketing consent remains separate. P10 proposes one gift per year, a prior paid visit and seven days to claim it. Plan access remains open.
+D15 adds optional birthday gifts to the MVP specification. The owner chooses the offer and the customer chooses whether to share a day and month with that business. A gift uses the D14 claim code and leaves the stamp cycle intact. Marketing consent remains separate. P10 confirms one gift per year, a prior paid visit and seven days to claim it, on Pro and Business.
 
-The [interface guide](interface.md) covers the four affected screens. The [transaction examples](transactions.md) cover annual issuance and redemption. Open preview/birthday.html from the extracted package to compare available, redeemed and expired gifts with fictional data. The console and API do not issue birthday gifts yet.
+The [interface guide](interface.md) covers the four affected screens. The [transaction examples](transactions.md) cover annual issuance and redemption. Open preview/birthday.html from the extracted package to compare available, redeemed and expired gifts with fictional data. The API and web app issue and redeem gifts since M10.
 
 ## Security in v1.7
 
