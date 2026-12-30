@@ -151,11 +151,10 @@ Emails stay off until `EMAIL_FROM` is set in the API environment. The address mu
 
 | Request | Endpoint |
 | --- | --- |
-| Copy | `GET /me/data` |
 | Delete one card | `POST /me/cards/{code}/delete` with `cardId` |
 | Delete everything | `POST /me/data/delete` with `confirm` |
 
-None of these asks for a new sign-in. The screen asks once before deleting.
+Neither asks for a new sign-in. The screen asks once before deleting.
 
 Deleting works at any time, also when the shop is closed or paused. Repeating it is safe. The card ID stops an old screen from deleting a card saved later.
 

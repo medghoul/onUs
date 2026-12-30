@@ -63,7 +63,7 @@ See [D15 and the proposed rules](12-birthday-rewards.md). Customer copy must dis
 
 ## Your data in the wallet
 
-- **S13 · Preferences.** Show **Remove this card** at the end of each card and **Your data** once below them, with **Download my data** and **Delete my data**. Hide **Delete my data** from an owner without cards, because there is nothing to delete.
+- **S13 · Preferences.** Show **Remove this card** at the end of each card and **Your data** once below them, with **Delete my data**. Hide **Your data** from an owner without cards, because there is nothing to delete.
 - **Before deleting.** List what is lost, name the shops, say what the shop keeps and that it cannot be undone. Say that a business account stays open when there is one. This one confirmation is enough, without a new sign-in.
 - **Afterwards.** After one card, stay in the wallet. After everything, say that the person is signed out and lead to the home page.
 

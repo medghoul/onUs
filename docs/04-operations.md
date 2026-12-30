@@ -45,7 +45,7 @@ Use 30 days for redacted operational logs and 90 days for campaign delivery deta
 
 Customers act on their own data in **My wallet**, without asking anyone. The founder chose this on 30 December 2026. A lawyer should confirm it before launch.
 
-- **Copy.** The customer downloads a file straight away. Nothing is stored for later, so there is no link to expire.
+- **Copy.** There is no download. The founder removed it on 30 December 2026. Customers ask through the support page, and we answer by hand within one month after checking who they are.
 - **Delete one card or everything.** A screen says what is lost, including unused rewards. The deletion happens as soon as the customer confirms. Neither needs a new sign-in. Closing a business does.
 - **What stays.** The shop keeps the times of visits and used rewards without a name. Proof of email consent stays with a hash instead of the address. Blocked addresses stay as a hash. The [transaction notes](transactions.md#customer-data-requests) list every record.
 - **Owners.** Someone who also runs a business deletes only their own cards in the wallet. The business is closed in Settings.

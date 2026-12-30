@@ -4,15 +4,15 @@
 
 ### Customer data requests
 
-On 30 December 2026 all 199 API tests passed against DynamoDB Local, and all 59 web tests passed with the production build.
+On 30 December 2026 all 198 API tests passed against DynamoDB Local, and all 59 web tests passed with the production build.
 
 - **API.** Tests read the whole table after a deletion and look for the name, address, member and pass code. They cover another customer and another shop left alone, a stamp at the same moment, an interrupted cleanup, visits saved before this release, a closed shop, late writes, a new card after a deletion, a second device, an old sign-in, a failure at Cognito and someone who runs a business.
-- **Browser.** Headless Chrome ran against a separate local table: one card, everything, the download, failures with a retry, keyboard and deleting everything with one confirmation. Layout was checked at 320, 390 and 1280 px in five languages, mixing light and dark.
-- **Open.** On AWS development, removing one card, an owner deleting all cards and the hourly job worked on 30 December 2026, before the second sign-in was removed. Deleting a Cognito user and the download have not run there yet. No real phone pass was checked. No backup was restored, so T23 is partial. A lawyer should review what stays.
+- **Browser.** Headless Chrome ran against a separate local table: one card, everything, failures with a retry, keyboard and deleting everything with one confirmation. Layout was checked at 320, 390 and 1280 px in five languages, mixing light and dark.
+- **Open.** On AWS development, removing one card, an owner deleting all cards and the hourly job worked on 30 December 2026, before the second sign-in was removed. Removing one card without a second sign-in also worked there. Deleting a Cognito user has not run there yet. No real phone pass was checked. No backup was restored, so T23 is partial. A lawyer should review what stays.
 
 ### Closing and deleting a business
 
-On 30 December 2026 all 199 API tests passed against DynamoDB Local, and all 59 web tests passed with the production build. Not committed or deployed.
+On 30 December 2026 all 198 API tests passed against DynamoDB Local, and all 59 web tests passed with the production build.
 
 - **API.** Tests move the clock past 30 days and then read the whole table. They cover the customers' names and addresses, another shop left alone, reopening, a plan resumed or an invoice opened after closing, an interrupted deletion, a failure at Cognito, an owner with cards elsewhere and a business without a program.
 - **Browser.** Headless Chrome ran against a separate local table: closing by keyboard, both dates, reopening after a failure, the notice on the customer's card, the owner's wallet and the support link. Refusals and waiting states were simulated. Layout was checked at 320, 390 and 1280 px in five languages, mixing light and dark.
