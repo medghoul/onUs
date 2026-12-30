@@ -41,9 +41,27 @@ Explain the purpose before asking. Record the member’s choice per business. Al
 
 ## Retention and deletion proposal
 
-Use one-day export links, 30 days for redacted operational logs and 90 days for campaign delivery detail. Review dormant cards after 24 months. Never erase earned value just because a subscription ends. Agree a notice and wind-down process with merchants before launch.
+Use 30 days for redacted operational logs and 90 days for campaign delivery detail. Review dormant cards after 24 months. Never erase earned value just because a subscription ends. Agree a notice and wind-down process with merchants before launch.
 
-Delete or anonymize personal fields and disable wallet credentials on an approved erasure request. Explain the effect on rewards before confirmation. Retain only justified suppression, fraud or statutory accounting records under an approved schedule. Make sure a backup restore reapplies deletions. Privacy and finance reviewers must approve the schedule before collection.
+Customers act on their own data in **My wallet**, without asking anyone. The founder chose this on 30 December 2026. A lawyer should confirm it before launch.
+
+- **Copy.** The customer downloads a file straight away. Nothing is stored for later, so there is no link to expire.
+- **Delete one card or everything.** A screen says what is lost, including unused rewards. The deletion happens as soon as the customer confirms. Neither needs a new sign-in. Closing a business does.
+- **What stays.** The shop keeps the times of visits and used rewards without a name. Proof of email consent stays with a hash instead of the address. Blocked addresses stay as a hash. The [transaction notes](transactions.md#customer-data-requests) list every record.
+- **Owners.** Someone who also runs a business deletes only their own cards in the wallet. The business is closed in Settings.
+
+Owners close their business in **Settings, Advanced**. The founder chose these steps on 30 December 2026.
+
+1. **Settle.** Cancel any paid plan and pay any open invoice. Closing is refused until then. A plan that is already cancelled may run to its end.
+2. **Close.** Type the business name after a recent sign-in. Joins, stamps, redemptions and emails stop at once.
+3. **30 days.** The owner can reopen the business. Customers still see their card, with the date it will be deleted.
+4. **Delete.** The business, all customer cards, unused rewards and the owner's account are deleted. An owner with cards in other shops stays as a customer. If a plan is active again or an invoice is open, nothing is deleted until that is settled.
+
+**What stays.** Invoices stay in Stripe for the legal period. Proofs of email consent stay with a hash instead of the address. A lawyer should confirm the 30 days and how customers are told.
+
+Retain only justified suppression, fraud or statutory accounting records under an approved schedule. Privacy and finance reviewers must approve the schedule before collection.
+
+**After restoring a backup,** delete again everything removed since the restore point, before anyone can use the restored table. The `REMOVALS` log in the live table lists it for 36 days. No script does this yet, and the restore drill has not been run. If the live table is lost, its log is lost too.
 
 # Measurement and service targets
 

@@ -61,6 +61,19 @@ See [D15 and the proposed rules](12-birthday-rewards.md). Customer copy must dis
 - **Confirmation page.** `/confirm-email` asks for one press before anything is saved. It uses the language of the email, unless the device already has one. Explain an expired link and how to get a new one.
 - Join stays short. The email question appears on the card after joining, not in the join form.
 
+## Your data in the wallet
+
+- **S13 · Preferences.** Show **Remove this card** at the end of each card and **Your data** once below them, with **Download my data** and **Delete my data**. Hide **Delete my data** from an owner without cards, because there is nothing to delete.
+- **Before deleting.** List what is lost, name the shops, say what the shop keeps and that it cannot be undone. Say that a business account stays open when there is one. This one confirmation is enough, without a new sign-in.
+- **Afterwards.** After one card, stay in the wallet. After everything, say that the person is signed out and lead to the home page.
+
+## Closing a business
+
+- **S16 · Advanced.** List the steps in order: settle the plan and invoices, what stops at once, 30 days to reopen, then deletion. If a plan or an invoice is in the way, say which one and link to Billing.
+- **While closed.** Show both dates and **Reopen business**. If the deletion is waiting, show the reason instead of the date, with a link to Billing. Billing keeps a link to invoices after a plan has ended.
+- **Customers.** Show on the card that the business has closed and when the card will be deleted.
+- **Owner's wallet.** The button reads **Delete my cards**, so nobody takes it for deleting the business.
+
 ## Email campaigns
 
 - **S14 · Owner.** Open **Email campaigns** from the menu at `/dashboard/campaigns`. Show the month's allowance, when it starts again and the latest campaigns with their status. On Starter, lead to Billing. Without a support email, lead to Settings, because customers reply to that address.

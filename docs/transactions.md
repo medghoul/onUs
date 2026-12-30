@@ -135,7 +135,7 @@ Only a press on the button behind that link gives consent, so a mail scanner tha
 | Sign-in address | `USER#actor` / `SIGN_IN_EMAIL` | The address from Google or Apple, whether they verified it, and when it was saved. |
 | Choice | `USER#actor` / `EMAIL#code` | The confirmed address and the one waiting for its link. An address nobody confirms expires with the link. |
 | Subscriber | `SHOP#code` / `SUBSCRIBER#cardId` | The mailing list. Written on confirmation and deleted on withdrawal, in the same write. |
-| Proof | `SHOP#code` / `CONSENT#cardId#time#id` | Confirmed or withdrawn, with time, source, language, text version and address. Never overwritten. |
+| Proof | `SHOP#code` / `CONSENT#cardId#time#id` | Confirmed or withdrawn, with time, source, language, text version and address. Never overwritten, except that deleting the card replaces the address with its hash. |
 | Link | `EMAIL_LINK#hash` / `MEMBER` | Finds the member and business. Expires after 48 hours. |
 | Limits | `SENT#ADDRESS#hash` and `SENT#MEMBER#actor` / `CONFIRMATIONS` | At most 5 confirmation emails a day per address and 10 per member, one minute apart per card. |
 
@@ -146,6 +146,66 @@ When the provider refuses the confirmation email, the earlier choice is put back
 The Cognito user pool must map `email` and `email_verified` from each provider. See [authentication](07-authentication.md#email-address). Without the mapping, customers type an address and confirm it by link.
 
 Emails stay off until `EMAIL_FROM` is set in the API environment. The address must be on a domain verified in Amazon SES in the same region. Links use `WEB_ORIGIN`. The sender name is the business. Replies go to its support email.
+
+## Customer data requests
+
+| Request | Endpoint |
+| --- | --- |
+| Copy | `GET /me/data` |
+| Delete one card | `POST /me/cards/{code}/delete` with `cardId` |
+| Delete everything | `POST /me/data/delete` with `confirm` |
+
+None of these asks for a new sign-in. The screen asks once before deleting.
+
+Deleting works at any time, also when the shop is closed or paused. Repeating it is safe. The card ID stops an old screen from deleting a card saved later.
+
+**First write.** One transaction deletes the membership, card, pass, barcode, claim, gift, birthday, nearby choice, email choice, mailing list entry and email links. It fails and is tried again if a stamp or a new choice arrived in between. After it, nobody can stamp, scan or email the card. Every write that adds a personal record checks the membership, so a slow request cannot bring one back.
+
+**Cleanup.** Next, the same request cleans the history. The `removals` Lambda repeats it every hour at 35 minutes past if it was interrupted.
+
+| Record | What happens |
+| --- | --- |
+| Visit events | Kept without the note of a correction, because the shop may have written a name in it. |
+| Receipts | Deleted, because they repeat the card with its name. |
+| Consent proofs | Kept with a hash instead of the address. |
+| Saved phone passes | `WALLET#serial` / `SOURCE` loses the member. The next pass update marks the pass as no longer valid. |
+| Email limits, campaign deliveries | Hold no name or address. They expire by themselves, after at most 90 days. |
+
+| Record | Key | Purpose |
+| --- | --- | --- |
+| Queue | `REMOVAL_QUEUE` / `SHOP#code#cardId` | Cleanups that are not finished. |
+| Log | `REMOVALS` / `SHOP#code#cardId` or `USER#actor` | Internal IDs and time only. Kept for 36 days, one more than a backup can be restored. |
+| Totals | `SHOP#code` / `REMOVED` | Rewards used on deleted cards, so the shop's total does not drop. |
+| Unsubscribe index | `SHOP#code` / `UNSUBSCRIBE#cardId#hash` | Finds the unsubscribe links of a card. Links replaced before this record existed are not found. They hold internal IDs only. |
+
+**Everything.** For someone without a business, the API signs out other devices, deletes all cards and everything under `USER#actor`, and deletes the user in Cognito, which has its own copy of the address. Last, it deletes the link to the provider account and ends the session, so a failure before that can be repeated. Signing in again creates a new person. The API role may only delete users in its own pool.
+
+## Closing and deleting a business
+
+| Request | Endpoint | Refused with |
+| --- | --- | --- |
+| Close | `POST /me/closure` with `confirmName` and a sign-in from the last five minutes | `SUBSCRIPTION_ACTIVE`, `INVOICE_UNPAID` |
+| Reopen | `POST /me/closure/reopen` | Conflict once deletion has started |
+
+Closing asks Stripe for the current subscription and open invoices, because the saved copy can be older. It writes the closure for the owner and the shop, and a queue entry, in one transaction. `deletesAt` is 30 days later.
+
+The hourly `removals` Lambda deletes businesses that are due:
+
+1. **Check again.** If a subscription renews or an invoice is open, save `waiting` and stop. The next run checks again.
+2. **Mark.** Set `deleting`, only if the closure is still the same one. From here the business cannot be reopened.
+3. **Cards.** Delete each customer's card in the same way as a customer request.
+4. **Shop.** Delete what the shop's records point to, then the records. This order lets an interrupted run find the rest.
+5. **Owner.** Without cards elsewhere, sign out every device, delete the Cognito user and the link to the provider account. Last, one transaction deletes the owner's records, the closure and the queue entry, and writes the log.
+
+| Record | Key | Purpose |
+| --- | --- | --- |
+| Queue | `CLOSURE_QUEUE` / `USER#actor` | Closed businesses and their date. |
+| Member | `SHOP#code` / `MEMBER#cardId` | Finds the customer behind a card. |
+| Log | `REMOVALS` / `SHOP#code` | Internal IDs and time only, for 36 days. |
+
+`CLOSURE_DAYS` sets the wait. Production accepts only 30. On development, 0 deletes at the next hourly run. The value counts when the business is closed, so a later change does not move an existing date.
+
+**Limits.** Cards saved before the member record existed are found only if the customer chose to receive emails. For the others the shop is deleted, but the customer's own link to the card, and a birthday if they gave one, stay until they delete their data. Only development has such cards. After deletion the same person can start a new trial. No email warns the owner or the customers before the deletion.
 
 ## Trial reminders to the owner
 
@@ -169,7 +229,7 @@ An owner writes the message in one or more languages, previews who gets it, send
 | Queue | `CAMPAIGN_QUEUE` / `SHOP#code#id` | Campaigns that are scheduled or being sent. |
 | Usage | `SHOP#code` / `EMAIL_USAGE#YYYY-MM` | Campaigns and emails used in a month at the business. |
 | Delivery | `CAMPAIGN#id` / `TO#cardId` | Outcome for one recipient, without the address. Kept for 90 days. |
-| Last email | `SHOP#code` / `LAST_EMAIL#hash` | Allows one email a week per address, counting campaigns and automatic emails. Expires after seven days. |
+| Last email | `SHOP#code` / `LAST_EMAIL#hash` | Allows one email a week per address, counting campaigns and automatic emails. Removed when Amazon SES refuses the email. Expires after seven days. |
 | Unsubscribe | `UNSUBSCRIBE#hash` / `MEMBER` | Finds the member from the token in an email. The token can only stop emails. |
 | Blocked | `BLOCKED#hash` / `ADDRESS` | An address that does not exist or reported spam. Applies to every business. |
 
