@@ -183,7 +183,7 @@ Deleting works at any time, also when the shop is closed or paused. Repeating it
 
 | Request | Endpoint | Refused with |
 | --- | --- | --- |
-| Close | `POST /me/closure` with `confirmName` and a sign-in from the last five minutes | `SUBSCRIPTION_ACTIVE`, `INVOICE_UNPAID` |
+| Close | `POST /me/closure` with `confirmName` | `SUBSCRIPTION_ACTIVE`, `INVOICE_UNPAID` |
 | Reopen | `POST /me/closure/reopen` | Conflict once deletion has started |
 
 Closing asks Stripe for the current subscription and open invoices, because the saved copy can be older. It writes the closure for the owner and the shop, and a queue entry, in one transaction. `deletesAt` is 30 days later.

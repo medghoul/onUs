@@ -46,14 +46,14 @@ Use 30 days for redacted operational logs and 90 days for campaign delivery deta
 Customers act on their own data in **My wallet**, without asking anyone. The founder chose this on 30 December 2026. A lawyer should confirm it before launch.
 
 - **Copy.** There is no download. The founder removed it on 30 December 2026. Customers ask through the support page, and we answer by hand within one month after checking who they are.
-- **Delete one card or everything.** A screen says what is lost, including unused rewards. The deletion happens as soon as the customer confirms. Neither needs a new sign-in. Closing a business does.
+- **Delete one card or everything.** A screen says what is lost, including unused rewards. The deletion happens as soon as the customer confirms. Neither needs a new sign-in.
 - **What stays.** The shop keeps the times of visits and used rewards without a name. Proof of email consent stays with a hash instead of the address. Blocked addresses stay as a hash. The [transaction notes](transactions.md#customer-data-requests) list every record.
 - **Owners.** Someone who also runs a business deletes only their own cards in the wallet. The business is closed in Settings.
 
 Owners close their business in **Settings, Advanced**. The founder chose these steps on 30 December 2026.
 
 1. **Settle.** Cancel any paid plan and pay any open invoice. Closing is refused until then. A plan that is already cancelled may run to its end.
-2. **Close.** Type the business name after a recent sign-in. Joins, stamps, redemptions and emails stop at once.
+2. **Close.** Type the business name. No new sign-in is needed. Joins, stamps, redemptions and emails stop at once.
 3. **30 days.** The owner can reopen the business. Customers still see their card, with the date it will be deleted.
 4. **Delete.** The business, all customer cards, unused rewards and the owner's account are deleted. An owner with cards in other shops stays as a customer. If a plan is active again or an invoice is open, nothing is deleted until that is settled.
 
