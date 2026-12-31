@@ -55,7 +55,9 @@ Version the HTTP API under /v1. B means /businesses/{businessId}. Scope response
 | Owner | POST /businesses and POST B/programs/{id}/publish | Create workspace or publish a validated draft. Return version, dates and join links. |
 | Team | POST B/cards/resolve and GET B/cards/{id} | Check a card, reference or claim code. Show only authorized fields. |
 | Team | POST B/cards/{id}/stamps or POST B/cards/{id}/redemptions | Require version and request key. A claim code is mandatory for redemption. |
-| Owner | POST B/events/{id}/reverse and POST B/invitations | Validate latest event and reason, or validate available seats and locations. |
+| Owner | POST B/events/{id}/reverse | Validate latest event and reason. |
+| Owner | GET and POST B/team, POST B/team/{id}/link, /confirm and /remove | Validate available seats and send the invitation. Access starts when the invited address signs in, or with confirm, and ends with remove, also for a visit being saved. |
+| Invited person | POST /me/invitations/view and /accept, GET /me/work | Read or use a link once. Wait for the owner. |
 | Owner | POST B/campaigns/{id}/send and GET B/reports | Freeze content, reserve quota and queue work. Return job or scoped report. |
 | Billing | POST B/checkout, B/portal, B/subscription, B/subscription/change and POST /stripe/events | Validate plan and price mapping. Verify raw callback signature before processing. |
 | Admin | POST /admin/businesses/{id}/suspend | Require privileged identity, case and reason. Return audit ID and new state. |

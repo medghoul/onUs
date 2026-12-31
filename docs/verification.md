@@ -1,5 +1,19 @@
 # Verification scope
 
+## M11
+
+### Staff accounts
+
+On 31 December 2026 all 214 API tests passed against DynamoDB Local, and all 60 web tests passed with the production build. The work is on `milestone/11-operations`, not committed or deployed.
+
+- **Invitations by email.** API tests cover the invited address, another one, one the provider had not verified, none at all, a repeated address, sending again, five emails a day per address and an email that does not leave. The browser checks simulated the sent email and the matching sign-in.
+- **Closed notice.** The Overview was checked closed, after a failed attempt to reopen and reopened.
+- **API.** Tests cover a link used once, by three people at the same time, after 48 hours, replaced and cancelled. They cover access before the confirmation, every owner route refused to staff, another shop, their own card, a removal while a stamp is being saved, seats taken at the same moment, a smaller plan now or scheduled, a paused and a closed shop, and what is left after deleting the person or the shop.
+- **Browser.** Headless Chrome ran against a separate local table: invite, accept, confirm, stamp, redeem and remove with two sessions. Sign-in and an older API were simulated. Layout was checked at 320, 390 and 1280 px in five languages, mixing light and dark.
+- **AWS.** On 31 December 2026 an invitation by link with a Google sign-in, the confirmation, closing and reopening worked on development.
+  An invitation email also arrived, sent from the shop name.
+- **Open.** Accepting an emailed invitation on AWS and a phone camera were not tested. Staff are not assigned to one site.
+
 ## M10
 
 ### Customer data requests
@@ -16,7 +30,8 @@ On 30 December 2026 all 198 API tests passed against DynamoDB Local, and all 59 
 
 - **API.** Tests move the clock past 30 days and then read the whole table. They cover the customers' names and addresses, another shop left alone, reopening, a plan resumed or an invoice opened after closing, an interrupted deletion, a failure at Cognito, an owner with cards elsewhere and a business without a program.
 - **Browser.** Headless Chrome ran against a separate local table: closing by keyboard, both dates, reopening after a failure, the notice on the customer's card, the owner's wallet and the support link. Refusals and waiting states were simulated. Layout was checked at 320, 390 and 1280 px in five languages, mixing light and dark.
-- **Open.** Nothing ran on AWS or against Stripe yet. The invoice check was tested only with a stand-in for Stripe.
+- **AWS.** On 31 December 2026, with `CLOSURE_DAYS=0` on development, an owner closed, reopened and closed a trial business. While closed, changes were refused. The next hourly job deleted it with no failures. Only the coded consent proof and the removal markers stayed, plus the owner’s sign-in, because that person works in another shop.
+- **Open.** The invoice check was tested only with a stand-in for Stripe. Deleting an owner’s Cognito user has not run on AWS.
 
 ### Birthday gifts
 
@@ -76,7 +91,7 @@ On 24 December 2026 all 105 API tests passed against DynamoDB Local, and the dev
 | Checkout, plan change, scheduled downgrade, keep plan | Passed live | Stripe sandbox with the deployed development API, 23 and 24 December. |
 | Failed renewal, failed first charge, declined upgrade | Passed | Stripe test clocks and API tests. Not tried in the deployed app. |
 | T17 repeated, late and unsigned events | Passed | API tests. |
-| T18 limits | Partly passed | Nearby and locations. Staff seats are not built. |
+| T18 limits | Partly passed | Nearby and locations here. Staff seats were added in M11. |
 | T14 reminder emails | Passed locally | Built in M10. No real email sent yet. |
 | T22 tax, e-invoices and credit notes | Open | Waiting for the accountant. |
 

@@ -70,9 +70,15 @@ See [D15 and the proposed rules](12-birthday-rewards.md). Customer copy must dis
 ## Closing a business
 
 - **S16 · Advanced.** List the steps in order: settle the plan and invoices, what stops at once, 30 days to reopen, then deletion. If a plan or an invoice is in the way, say which one and link to Billing.
-- **While closed.** Show both dates and **Reopen business**. If the deletion is waiting, show the reason instead of the date, with a link to Billing. Billing keeps a link to invoices after a plan has ended.
+- **While closed.** Show both dates and **Reopen business**, in Settings and on the Overview. The Overview then hides setup steps, the QR code and **Add stamp**. If the deletion is waiting, show the reason instead of the date, with a link to Billing. Billing keeps a link to invoices after a plan has ended.
 - **Customers.** Show on the card that the business has closed and when the card will be deleted.
 - **Owner's wallet.** The button reads **Delete my cards**, so nobody takes it for deleting the business.
+
+## Team and staff counter
+
+- **S09 · Owner.** Open **Team** from the menu at `/dashboard/team`. Ask for a name and an email address and send the invitation. **Create a link instead** needs only a name. Show the link once with **Copy link** in both cases, and say so when the email could not be sent. List people with their state, and put those waiting for a confirmation first, with the email address they used. When all seats are taken, lead to Billing instead of showing the form.
+- **Invitation.** `/join-team` names the shop and what the person will do, and says which email address the owner will see, or that access starts at once. Nothing happens before **Accept invitation**. The token stays after # and in the tab, so it survives the sign-in and never reaches a server log.
+- **S07 · Staff.** `/dashboard/work` shows one thing at a time: **Scan card**, or the number on the card or a reward code. After a scan show the card and one action. No customer list, correction or settings. Say why when stamps are paused, the card is their own or the access has ended.
 
 ## Email campaigns
 

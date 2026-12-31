@@ -18,11 +18,13 @@ Each business has its own locations, programs, cards, consent records and subscr
 | Send campaigns | If entitled | No | No | No |
 | Suspend a workspace | No | No | No | Audited |
 
+In M11 staff work for the whole business. Assigning a person to one site waits until sites exist as records of their own.
+
 ## Account lifecycle
 
-Owners continue with Apple or Google and create a location. A staff invitation reserves a role and sites for 48 hours. Bind it to the signed-in person only after confirming the intended recipient. A replacement cancels the old link. Revoke permissions immediately, including for open sessions.
+Owners continue with Apple or Google and create a location. A staff invitation reserves a role and sites for 48 hours. Bind it to the signed-in person only after confirming the intended recipient. The owner enters a name and an email address, and NextOnUs sends the invitation. Whoever signs in with that address, verified by Google or Apple, gets access at once. For any other address, such as Apple’s hidden one, the owner confirms the person, so a forwarded link opens nothing. The owner can also create a link and pass it on. A replacement cancels the old link. Revoke permissions immediately, including for open sessions.
 
-Customers can recover a card through the original provider and decline marketing. Staff see only a display name, masked reference, reward and balance. They cannot browse contact lists or export customer records.
+Customers can recover a card through the original provider and decline marketing. Staff see only a display name, masked reference, reward and balance. They cannot browse contact lists or export customer records, correct a visit or add stamps to their own card.
 
 ## Support access
 
