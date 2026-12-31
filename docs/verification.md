@@ -15,6 +15,15 @@ On 31 December 2026 all 214 API tests passed against DynamoDB Local, and all 60 
 - **Email frame.** The new frame with logos and footer was checked in Chrome at 320 and 700 px, and the campaign preview in five languages. All 215 API tests pass.
 - **Open.** Accepting an emailed invitation on AWS, a phone camera, and the new email frame in Gmail, Outlook and Apple Mail were not tested. Staff are not assigned to one site.
 
+### Owner reports
+
+On 31 December 2026 all 221 API tests passed against DynamoDB Local, and all 64 web tests passed with the production build. The API is deployed on development.
+
+- **AWS.** The log shows new stamps and three requests answered without an error. 41 older visits and rewards were copied, and a second run found nothing left to copy. The report code then counted 40 visits and 4 rewards from the live table.
+- **API.** Tests cover days in the time zone of the shop, the change to summer time, corrections, the 30-day limit for returning customers, a deleted card, Starter, invalid periods, and staff or another owner asking for a report or a history.
+- **Browser.** Headless Chrome checked real stamps, a correction and a stamp by staff, the CSV file, a failed request, an empty shop and Starter. Layout was checked with sample numbers at 320, 390 and 1280 px in five languages, mixing light and dark.
+- **Open.** The history of a customer was not opened on AWS. Speed with a large number of visits was not measured.
+
 ## M10
 
 ### Customer data requests

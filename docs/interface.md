@@ -80,6 +80,14 @@ See [D15 and the proposed rules](12-birthday-rewards.md). Customer copy must dis
 - **Invitation.** `/join-team` names the shop and what the person will do, and says which email address the owner will see, or that access starts at once. Nothing happens before **Accept invitation**. The token stays after # and in the tab, so it survives the sign-in and never reaches a server log.
 - **S07 · Staff.** `/dashboard/work` shows one thing at a time: **Scan card**, or the number on the card or a reward code. After a scan show the card and one action. No customer list, correction or settings. Say why when stamps are paused, the card is their own or the access has ended.
 
+## Reports
+
+- **S04 · Owner.** Open **Reports** from the menu at `/dashboard/reports`. Show new customers, visits, rewards used and customers who came back, then the visits per day. Use weeks for 90 days. Keep every day in a table under the chart, for keyboards and screen readers.
+- Always show the return rate with its numbers, such as 12 of 40. Without customers to observe, show a dash and say when it appears. Say how things are counted and when the numbers were read.
+- Starter shows the last 30 days. Pro and Business choose 7, 30 or 90 days and download a CSV file.
+- Do not count visits per person on the team. In Italy, monitoring staff has its own legal rules.
+- **S08 · History.** The dialog of a customer has **Show history** with the latest 50 events and who confirmed each. Someone who left the team appears as **No longer on the team**.
+
 ## Emails
 
 - All emails share one frame: a white card with centered text, and the NextOnUs mark with links to Privacy and Support below it.

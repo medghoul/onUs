@@ -165,6 +165,7 @@ Deleting works at any time, also when the shop is closed or paused. Repeating it
 | Record | What happens |
 | --- | --- |
 | Visit events | Kept without the note of a correction, because the shop may have written a name in it. |
+| Activity for reports | Kept. It holds the card ID, the action and the time. |
 | Receipts | Deleted, because they repeat the card with its name. |
 | Consent proofs | Kept with a hash instead of the address. |
 | Saved phone passes | `WALLET#serial` / `SOURCE` loses the member. The next pass update marks the pass as no longer valid. |
@@ -178,6 +179,16 @@ Deleting works at any time, also when the shop is closed or paused. Repeating it
 | Unsubscribe index | `SHOP#code` / `UNSUBSCRIBE#cardId#hash` | Finds the unsubscribe links of a card. Links replaced before this record existed are not found. They hold internal IDs only. |
 
 **Everything.** For someone without a business, the API signs out other devices, deletes all cards and everything under `USER#actor`, and deletes the user in Cognito, which has its own copy of the address. Last, it deletes the link to the provider account and ends the session, so a failure before that can be repeated. Signing in again creates a new person. The API role may only delete users in its own pool.
+
+## Reports
+
+`SHOP#code` / `ACTIVITY#time#cardId#version` holds every join, stamp, reward, gift and correction in the order of time. It is written in the same transaction as the event or the new card, so the two cannot differ. A report reads one range of it and counts in memory. Nothing is stored about the result.
+
+- Days are whole days in the time zone of the business, today included.
+- A corrected stamp or reward is left out on its own day.
+- The return rate looks at cards whose first stamp was at least 31 days ago, for as many days as the period. It counts those with another stamp on a later day within 30 days.
+- Visits saved before this record existed were copied into it once on development, on 31 December 2026. Older join dates were never saved, so those customers do not count as new.
+- There is no filter by location. Stamps do not record one, and owners no longer enter locations.
 
 ## Closing and deleting a business
 
