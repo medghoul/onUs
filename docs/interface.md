@@ -80,6 +80,12 @@ See [D15 and the proposed rules](12-birthday-rewards.md). Customer copy must dis
 - **Invitation.** `/join-team` names the shop and what the person will do, and says which email address the owner will see, or that access starts at once. Nothing happens before **Accept invitation**. The token stays after # and in the tab, so it survives the sign-in and never reaches a server log.
 - **S07 · Staff.** `/dashboard/work` shows one thing at a time: **Scan card**, or the number on the card or a reward code. After a scan show the card and one action. No customer list, correction or settings. Say why when stamps are paused, the card is their own or the access has ended.
 
+## Emails
+
+- All emails share one frame: a white card with centered text, and the NextOnUs mark with links to Privacy and Support below it.
+- Emails from a business show its logo, or its first letter without one. The trial reminder comes from NextOnUs and shows our mark.
+- Logos travel inside the email, so they need no public address. Keep the campaign preview in the web app close to this frame.
+
 ## Email campaigns
 
 - **S14 · Owner.** Open **Email campaigns** from the menu at `/dashboard/campaigns`. Show the month's allowance, when it starts again and the latest campaigns with their status. On Starter, lead to Billing. Without a support email, lead to Settings, because customers reply to that address.

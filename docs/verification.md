@@ -12,7 +12,8 @@ On 31 December 2026 all 214 API tests passed against DynamoDB Local, and all 60 
 - **Browser.** Headless Chrome ran against a separate local table: invite, accept, confirm, stamp, redeem and remove with two sessions. Sign-in and an older API were simulated. Layout was checked at 320, 390 and 1280 px in five languages, mixing light and dark.
 - **AWS.** On 31 December 2026 an invitation by link with a Google sign-in, the confirmation, closing and reopening worked on development.
   An invitation email also arrived, sent from the shop name.
-- **Open.** Accepting an emailed invitation on AWS and a phone camera were not tested. Staff are not assigned to one site.
+- **Email frame.** The new frame with logos and footer was checked in Chrome at 320 and 700 px, and the campaign preview in five languages. All 215 API tests pass.
+- **Open.** Accepting an emailed invitation on AWS, a phone camera, and the new email frame in Gmail, Outlook and Apple Mail were not tested. Staff are not assigned to one site.
 
 ## M10
 
